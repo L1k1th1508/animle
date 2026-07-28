@@ -39,5 +39,12 @@
   { "id": "mha_allmight", "name": "All Might", "anime_source": "My Hero Academia", "role": "side", "power_tier": 5 },
   { "id": "mha_todoroki", "name": "Shoto Todoroki", "anime_source": "My Hero Academia", "role": "protagonist", "power_tier": 4 },
   { "id": "mha_endeavor", "name": "Enji Todoroki (Endeavor)", "anime_source": "My Hero Academia", "role": "side", "power_tier": 5 },
-  { "id": "mha_shigaraki", "name": "Tomura Shigaraki", "anime_source": "My Hero Academia", "role": "antagonist", "power_tier": 5 }
+  { "id": "mha_shigaraki", "name": "Tomura Shigaraki", "anime_source": "My Hero Academia", "role": "antagonist", "power_tier": 5 },
+
+  {"id":"ds_tanjiro","name":"Tanjiro Kamado","anime_source":"Demon Slayer","role":"protagonist","power_tier":4},
+  {"id":"ds_nezuko","name":"Nezuko Kamado","anime_source":"Demon Slayer","role":"side","power_tier":4},
+  {"id":"ds_zenitsu","name":"Zenitsu Agatsuma","anime_source":"Demon Slayer","role":"side","power_tier":3},
+  {"id":"ds_inosuke","name":"Inosuke Hashibira","anime_source":"Demon Slayer","role":"side","power_tier":4},
+  {"id":"ds_muzan","name":"Muzan Kibutsuji","anime_source":"Demon Slayer","role":"antagonist","power_tier":5},
+  {"id":"ds_kokushibo","name":"Kokushibo","anime_source":"Demon Slayer","role":"antagonist","power_tier":5}
 ]
