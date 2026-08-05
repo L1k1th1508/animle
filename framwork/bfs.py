@@ -11,7 +11,7 @@ def bfs_adjacency_list(relationships):
             dic[b]=[]
         dic[b].append(a)
     return dic
-def bfs_tiered_hints(target_id,dic,max_depth=3):
+def bfs_tiered_hints(target_id,dic,max_depth=2):
     if target_id not in dic:
         raise ValueError(f"Target id {target_id} not found in the adjacency list.")
     tiers={}
