@@ -1,128 +1,1973 @@
 [
-  { "id": "op_luffy", "name": "Monkey D. Luffy", "anime_source": "One Piece", "role": "protagonist", "power_tier": 5, "abilities": ["Gum-Gum powers (Devil Fruit)", "Conqueror's Haki", "Gear transformations"], "arc_introduced": "East Blue (Romance Dawn)" },
-  { "id": "op_zoro", "name": "Roronoa Zoro", "anime_source": "One Piece", "role": "protagonist", "power_tier": 4, "abilities": ["Three-Sword Style", "Armament Haki", "Superhuman strength"], "arc_introduced": "East Blue" },
-  { "id": "op_sanji", "name": "Vinsmoke Sanji", "anime_source": "One Piece", "role": "protagonist", "power_tier": 4, "abilities": ["Black Leg fighting style", "Diable Jambe (fire kicks)", "Observation Haki"], "arc_introduced": "East Blue" },
-  { "id": "op_shanks", "name": "Shanks", "anime_source": "One Piece", "role": "side", "power_tier": 5, "abilities": ["Conqueror's Haki", "Master swordsman", "Legendary presence"], "arc_introduced": "Romance Dawn (prologue)" },
-  { "id": "op_ace", "name": "Portgas D. Ace", "anime_source": "One Piece", "role": "side", "power_tier": 4, "abilities": ["Mera Mera no Mi (fire powers)", "Conqueror's Haki", "Logia-type intangibility"], "arc_introduced": "Alabasta arc" },
-  { "id": "op_akainu", "name": "Sakazuki (Akainu)", "anime_source": "One Piece", "role": "antagonist", "power_tier": 5, "abilities": ["Magu Magu no Mi (magma powers)", "Absolute justice ideology", "Logia-type"], "arc_introduced": "Summit War (Marineford) arc" },
-  {"id": "op_sengoku", "name": "Sengoku", "anime_source": "One Piece", "role": "side", "power_tier": 5, "abilities": ["Hito Hito no Mi, Model: Daibutsu (Buddha powers)", "Strategic leadership", "Logia-type"], "arc_introduced": "Summit War (Marineford) arc" },
-  { "id": "op_blackbeard", "name": "Marshall D. Teach (Blackbeard)", "anime_source": "One Piece", "role": "antagonist", "power_tier": 5, "abilities": ["Yami Yami no Mi (darkness powers)", "Gura Gura no Mi (quake powers)", "Ambitious cunning"], "arc_introduced": "Post-Enies Lobby" },
-  { "id": "op_dracule", "name": "Dracule Mihawk", "anime_source": "One Piece", "role": "side", "power_tier": 5, "abilities": ["Master swordsman", "Haki mastery", "Calm and calculating demeanor"], "arc_introduced": "Baratie arc" },
-  { "id": "op_doflamingo", "name": "Donquixote Doflamingo", "anime_source": "One Piece", "role": "antagonist", "power_tier": 5, "abilities": ["Ito Ito no Mi (string powers)", "Manipulative leadership", "Haki mastery"], "arc_introduced": "Dressrosa arc" },
-  { "id": "op_kaido", "name": "Kaido of the Beasts", "anime_source": "One Piece", "role": "antagonist", "power_tier": 5, "abilities": ["Mythical Zoan-type (dragon form)", "Immense physical strength", "Haki mastery"], "arc_introduced": "Wano Country arc" },
-  {"id":"op_marco","name":"Marco the Phoenix","anime_source":"One Piece","role":"side","power_tier":4,"abilities":["Tori Tori no Mi, Model: Phoenix (regeneration)","Strategic leadership","Haki mastery"],"arc_introduced":"Summit War (Marineford) arc"},
-  {"id":"op_jinbe","name":"Jinbe","anime_source":"One Piece","role":"protagonist","power_tier":4,"abilities":["Fish-Man Karate","Haki mastery","Strategic combat experience","Water manipulation"],"arc_introduced":"Impel down"},
-  { "id": "op_eneru", "name": "Enel (Eneru)", "anime_source": "One Piece", "role": "antagonist", "power_tier": 5, "abilities": ["Goro Goro no Mi (lightning powers)", "Mantra (Observation Haki)", "Electromagnetic manipulation"], "arc_introduced": "Skypiea arc" },
-  { "id": "op_crocodile", "name": "Sir Crocodile", "anime_source": "One Piece", "role": "antagonist", "power_tier": 5, "abilities": ["Suna Suna no Mi (sand powers)", "Strategic manipulation", "Haki mastery"], "arc_introduced": "Alabasta arc" },
-  { "id": "op_daz_bonez", "name": "Daz Bones (Mr. 1)", "anime_source": "One Piece", "role": "antagonist", "power_tier": 4, "abilities": ["Supersonic blade transformation", "Enhanced durability", "Combat experience"], "arc_introduced": "Alabasta arc" },
-  { "id":"op_nami","name":"Nami","anime_source":"One Piece","role":"protagonist","power_tier":3,"abilities":["Weather manipulation via Clima-Tact","Cartography and navigation expertise","Strategic combat support"],"arc_introduced":"Orange Town arc"},
-  {"id":"op_sabo","name":"Sabo","anime_source":"One Piece","role":"protagonist","power_tier":4,"abilities":["Mera Mera no Mi (fire powers)","Revolutionary Army leadership","Haki mastery"],"arc_introduced":"Post-Enies Lobby"},
-
-
-  
-  { "id": "hq_hinata", "name": "Shoyo Hinata", "anime_source": "Haikyuu", "role": "protagonist", "power_tier": 3, "abilities": ["Explosive jumping power", "Quick-attack spike", "Relentless stamina"], "arc_introduced": "Karasuno's Revival" },
-  { "id": "hq_kageyama", "name": "Tobio Kageyama", "anime_source": "Haikyuu", "role": "protagonist", "power_tier": 4, "abilities": ["Precision setting", "Fast-paced sets", "High volleyball IQ"], "arc_introduced": "Karasuno's Revival" },
-  { "id": "hq_sugawara", "name": "Koshi Sugawara", "anime_source": "Haikyuu", "role": "side", "power_tier": 3, "abilities": ["Steady, reliable setting", "Team morale support", "Accurate serves"], "arc_introduced": "Karasuno's Revival" },
-  { "id": "hq_ukai", "name": "Keishin Ukai", "anime_source": "Haikyuu", "role": "side", "power_tier": 3, "abilities": ["Strategic coaching", "Inherited volleyball knowledge", "Match analysis"], "arc_introduced": "Karasuno's Revival" },
-  { "id": "hq_oikawa", "name": "Toru Oikawa", "anime_source": "Haikyuu", "role": "antagonist", "power_tier": 4, "abilities": ["Elite serving", "Master setter", "Tactical genius"], "arc_introduced": "Interhigh Preliminaries" },
-  { "id": "hq_kenma", "name": "Kenma Kozume", "anime_source": "Haikyuu", "role": "side", "power_tier": 3, "abilities": ["Game-analysis mindset", "Efficient low-effort setting", "Reads opponents quickly"], "arc_introduced": "Tokyo Expedition" },
-
-  { "id": "bl_isagi", "name": "Yoichi Isagi", "anime_source": "Blue Lock", "role": "protagonist", "power_tier": 4, "abilities": ["Field vision / spatial awareness", "Adaptive playstyle", "Direct shot"], "arc_introduced": "Introduction Arc" },
-  { "id": "bl_bachira", "name": "Meguru Bachira", "anime_source": "Blue Lock", "role": "protagonist", "power_tier": 4, "abilities": ["Unpredictable dribbling", "Creative improvisation", "Flow-state play"], "arc_introduced": "Introduction Arc" },
-  { "id": "bl_kunigami", "name": "Rensuke Kunigami", "anime_source": "Blue Lock", "role": "side", "power_tier": 4, "abilities": ["Powerful headers/shots", "Physical strength", "Team-first playstyle"], "arc_introduced": "Introduction Arc" },
-  { "id": "bl_chigiri", "name": "Hyoma Chigiri", "anime_source": "Blue Lock", "role": "side", "power_tier": 4, "abilities": ["Explosive speed", "Dribbling precision", "Comeback mentality"], "arc_introduced": "Introduction Arc" },
-  { "id": "bl_ego", "name": "Jinpachi Ego", "anime_source": "Blue Lock", "role": "side", "power_tier": 3, "abilities": ["Talent evaluation", "Manipulative coaching", "Ruthless training design"], "arc_introduced": "Introduction Arc" },
-  { "id": "bl_gagamaru", "name": "Gin Gagamaru", "anime_source": "Blue Lock", "role": "side", "power_tier": 3, "abilities": ["Acrobatic saves", "Extreme reflexes", "Unorthodox shot-blocking"], "arc_introduced": "Introduction Arc" },
-  { "id": "bl_raichi", "name": "Jingo Raichi", "anime_source": "Blue Lock", "role": "side", "power_tier": 3, "abilities": ["Infinite stamina", "Man-marking", "Aggressive defense"], "arc_introduced": "Introduction Arc" },
-  { "id": "bl_sae", "name": "Sae Itoshi", "anime_source": "Blue Lock", "role": "antagonist", "power_tier": 5, "abilities": ["World-class passing", "Beautiful ball control", "Calculated dribbling"], "arc_introduced": "Introduction Arc" },
-  { "id": "bl_nagi", "name": "Seishiro Nagi", "anime_source": "Blue Lock", "role": "side", "power_tier": 5, "abilities": ["Genius ball trapping", "Unorthodox volleys", "Extreme flexibility"], "arc_introduced": "First Selection Arc" },
-  { "id": "bl_reo", "name": "Reo Mikage", "anime_source": "Blue Lock", "role": "side", "power_tier": 4, "abilities": ["Chameleon copy ability", "Balanced physical stats", "Tactical playmaking"], "arc_introduced": "First Selection Arc" },
-  { "id": "bl_barou", "name": "Shoei Barou", "anime_source": "Blue Lock", "role": "side", "power_tier": 4, "abilities": ["Villainous playstyle", "Powerful chop dribble", "Long-range curve shots"], "arc_introduced": "First Selection Arc" },
-  { "id": "bl_zantetsu", "name": "Zantetsu Tsurugi", "anime_source": "Blue Lock", "role": "side", "power_tier": 3, "abilities": ["Explosive acceleration", "Left-footed curve shots", "High-speed pressing"], "arc_introduced": "First Selection Arc" },
-  { "id": "bl_niko", "name": "Ikki Niko", "anime_source": "Blue Lock", "role": "side", "power_tier": 3, "abilities": ["Spatial awareness", "Watchtower defense", "Interception"], "arc_introduced": "First Selection Arc" },
-  { "id": "bl_rin", "name": "Rin Itoshi", "anime_source": "Blue Lock", "role": "antagonist", "power_tier": 5, "abilities": ["Elite technical skill", "Perfectionist ball control", "Puppeteer playmaking"], "arc_introduced": "Second Selection Arc" },
-  { "id": "bl_aryu", "name": "Jyubei Aryu", "anime_source": "Blue Lock", "role": "side", "power_tier": 3, "abilities": ["Aerial superiority", "Long limb reach", "Glamorous trapping"], "arc_introduced": "Second Selection Arc" },
-  { "id": "bl_tokimitsu", "name": "Aoshi Tokimitsu", "anime_source": "Blue Lock", "role": "side", "power_tier": 3, "abilities": ["Anxious stamina", "Overwhelming physical strength", "Unstoppable charging"], "arc_introduced": "Second Selection Arc" },
-  { "id": "bl_shidou", "name": "Ryusei Shidou", "anime_source": "Blue Lock", "role": "antagonist", "power_tier": 5, "abilities": ["Extreme spatial penalty box awareness", "Acrobatic scoring", "Aggressive instincts"], "arc_introduced": "Second Selection Arc" },
-  { "id": "bl_karasu", "name": "Tabito Karasu", "anime_source": "Blue Lock", "role": "side", "power_tier": 4, "abilities": ["Analytical ball keeping", "Targeting weak links", "Midfield control"], "arc_introduced": "Third Selection Arc" },
-  { "id": "bl_otoya", "name": "Eita Otoya", "anime_source": "Blue Lock", "role": "side", "power_tier": 4, "abilities": ["Stealth off-the-ball movements", "High agility", "Ninja-like blind spot exploitation"], "arc_introduced": "Third Selection Arc" },
-  { "id": "bl_yukimiya", "name": "Kenyu Yukimiya", "anime_source": "Blue Lock", "role": "side", "power_tier": 4, "abilities": ["Street-style dribbling", "Gyro shot", "1v1 Emperor"], "arc_introduced": "Third Selection Arc" },
-  { "id": "bl_hiori", "name": "Yo Hiori", "anime_source": "Blue Lock", "role": "side", "power_tier": 3, "abilities": ["Pinpoint passing", "Calm field analysis", "Reflexive vision"], "arc_introduced": "Third Selection Arc" },
-  { "id": "bl_aiku", "name": "Oliver Aiku", "anime_source": "Blue Lock", "role": "antagonist", "power_tier": 4, "abilities": ["Total defense coordination", "High spatial awareness", "Physical dominance"], "arc_introduced": "U-20 Arc" },
-  { "id": "bl_sendo", "name": "Shuto Sendo", "anime_source": "Blue Lock", "role": "antagonist", "power_tier": 3, "abilities": ["Ace striker positioning", "Rebound reaction", "Team synergy"], "arc_introduced": "U-20 Arc" },
-
-
-  { "id": "bc_asta", "name": "Asta", "anime_source": "Black Clover", "role": "protagonist", "power_tier": 4, "abilities": ["Anti-magic swordsmanship", "Devil-fused strength", "Immense willpower"], "arc_introduced": "Introduction / grimoire acquisition" },
-  { "id": "bc_yuno", "name": "Yuno", "anime_source": "Black Clover", "role": "protagonist", "power_tier": 4, "abilities": ["Wind magic", "Spirit magic (Sylph)", "Elite magical control"], "arc_introduced": "Introduction / grimoire acquisition" },
-  { "id": "bc_yami", "name": "Yami Sukehiro", "anime_source": "Black Clover", "role": "side", "power_tier": 5, "abilities": ["Dark magic", "Master swordsman", "Mana manipulation"], "arc_introduced": "Black Bulls introduction" },
-  { "id": "bc_klaus", "name": "Klaus Lunettes", "anime_source": "Black Clover", "role": "side", "power_tier": 3, "abilities": ["Disciplined swordsmanship", "Rule-abiding magic style", "Golden Dawn training"], "arc_introduced": "Golden Dawn introduction" },
-  { "id": "bc_noelle", "name": "Noelle Silva", "anime_source": "Black Clover", "role": "side", "power_tier": 4, "abilities": ["Water magic", "Royal-family mana", "Growing control of powerful spells"], "arc_introduced": "Black Bulls introduction" },
-  { "id": "bc_julius", "name": "Julius Novachrono", "anime_source": "Black Clover", "role": "side", "power_tier": 5, "abilities": ["Time magic", "Wizard King authority", "Strategic leadership"], "arc_introduced": "Wizard King introduction" },
-  {"id":"bc_levin","name":"Levin","anime_source":"Black Clover","role":"side","power_tier":3,"abilities":["Lightning magic","Agile combat style","Quick spell casting"],"arc_introduced":"Royal Knights Selection arc"},
-  {"id":"bc_zenon","name":"Zenon Zogratis","anime_source":"Black Clover","role":"antagonist","power_tier":5,"abilities":["Bone magic","Devil possession (Lucifero)","Strategic combat"],"arc_introduced":"Spade Kingdom arc"},
-  {"id":"bc_dante","name":"Dante Zogratis","anime_source":"Black Clover","role":"antagonist","power_tier":5,"abilities":["Gravity magic","Devil possession (Lucifero)","Tactical manipulation"],"arc_introduced":"Spade Kingdom arc"},
-  {"id":"bc_vernica","name":"Vernica Zogratis","anime_source":"Black Clover","role":"antagonist","power_tier":5,"abilities":["Spatial magic","Devil possession (Lucifero)","Strategic deception"],"arc_introduced":"Spade Kingdom arc"},
-  {"id":"bc_liebe","name":"Liebe","anime_source":"Black Clover","role":"side","power_tier":4,"abilities":["Anti-magic powers","Devil-fused combat","Protective loyalty to Asta"],"arc_introduced":"Spade Kingdom arc"},
-
-  { "id": "dn_light", "name": "Light Yagami", "anime_source": "Death Note", "role": "protagonist", "power_tier": 5, "abilities": ["Death Note ownership", "Genius strategist", "Master manipulator"], "arc_introduced": "Introduction / early investigation" },
-  { "id": "dn_l", "name": "L", "anime_source": "Death Note", "role": "protagonist", "power_tier": 5, "abilities": ["Elite deduction", "Unconventional investigative methods", "Psychological analysis"], "arc_introduced": "Introduction / early investigation" },
-  { "id": "dn_ryuk", "name": "Ryuk", "anime_source": "Death Note", "role": "side", "power_tier": 4, "abilities": ["Shinigami eyes", "Death Note origin knowledge", "Immunity to human death"], "arc_introduced": "Introduction" },
-  { "id": "dn_misa", "name": "Misa Amane", "anime_source": "Death Note", "role": "side", "power_tier": 3, "abilities": ["Second Death Note ownership", "Traded shinigami eyes", "Devoted loyalty to Light"], "arc_introduced": "Second Kira arc" },
-  { "id": "dn_near", "name": "Near", "anime_source": "Death Note", "role": "side", "power_tier": 4, "abilities": ["Elite deduction (L's successor)", "Puzzle-solving mindset", "Detached strategic thinking"], "arc_introduced": "Post-L arc" },
-  { "id": "dn_soichiro", "name": "Soichiro Yagami", "anime_source": "Death Note", "role": "side", "power_tier": 3, "abilities": ["Police investigative leadership", "NPA task force command", "Moral resolve"], "arc_introduced": "Introduction / early investigation" },
-
-  { "id": "mha_deku", "name": "Izuku Midoriya", "anime_source": "My Hero Academia", "role": "protagonist", "power_tier": 3, "abilities": ["One For All (inherited quirk)", "Full Cowl technique", "Analytical quirk knowledge"], "arc_introduced": "U.A. entrance exam arc" },
-  { "id": "mha_bakugo", "name": "Katsuki Bakugo", "anime_source": "My Hero Academia", "role": "protagonist", "power_tier": 4, "abilities": ["Explosion quirk", "Aggressive close combat", "High combat instincts"], "arc_introduced": "U.A. entrance exam arc" },
-  { "id": "mha_allmight", "name": "All Might", "anime_source": "My Hero Academia", "role": "side", "power_tier": 5, "abilities": ["One For All (original wielder)", "Symbol of Peace presence", "Peak physical power"], "arc_introduced": "Introduction" },
-  { "id": "mha_todoroki", "name": "Shoto Todoroki", "anime_source": "My Hero Academia", "role": "protagonist", "power_tier": 4, "abilities": ["Half-Cold Half-Hot quirk", "Ice and fire manipulation", "Elite combat technique"], "arc_introduced": "Sports Festival arc" },
-  { "id": "mha_endeavor", "name": "Enji Todoroki (Endeavor)", "anime_source": "My Hero Academia", "role": "side", "power_tier": 5, "abilities": ["Hellflame quirk", "No. 1 hero-level power", "Relentless training discipline"], "arc_introduced": "Introduction (early hero rankings)" },
-  { "id": "mha_shigaraki", "name": "Tomura Shigaraki", "anime_source": "My Hero Academia", "role": "antagonist", "power_tier": 5, "abilities": ["Decay quirk", "League of Villains leadership", "Nihilistic destructive drive"], "arc_introduced": "USJ attack arc" },
-  {"id": "mha_dabi", "name": "Dabi", "anime_source": "My Hero Academia", "role": "antagonist", "power_tier": 4, "abilities": ["Blueflame quirk", "Pyrokinetic manipulation", "Strategic villainy"], "arc_introduced": "League of Villains arc" },
-  {"id":"mha_hawks","name":"Keigo Takami (Hawks)","anime_source":"My Hero Academia","role":"side","power_tier":4,"abilities":["Fierce wings for flight and offense","Intelligence gathering","Quick reflexes"],"arc_introduced":"Pro Hero arc"},
-
-  
-  { "id": "ds_tanjiro", "name": "Tanjiro Kamado", "anime_source": "Demon Slayer", "role": "protagonist", "power_tier": 4, "abilities": ["Water Breathing techniques", "Enhanced smell and perception", "Sun Breathing (Hinokami Kagura)"], "arc_introduced": "Final Selection Arc" },
-  { "id": "ds_nezuko", "name": "Nezuko Kamado", "anime_source": "Demon Slayer", "role": "side", "power_tier": 4, "abilities": ["Demon transformation", "Blood Demon Art (Exploding Blood)", "Enhanced regeneration and strength"], "arc_introduced": "Final Selection Arc" },
-  { "id": "ds_zenitsu", "name": "Zenitsu Agatsuma", "anime_source": "Demon Slayer", "role": "side", "power_tier": 3, "abilities": ["Thunder Breathing techniques", "Superhuman speed in sleep state", "Heightened hearing"], "arc_introduced": "Final Selection Arc" },
-  { "id": "ds_inosuke", "name": "Inosuke Hashibira", "anime_source": "Demon Slayer", "role": "side", "power_tier": 3, "abilities": ["Beast Breathing techniques", "Enhanced senses and agility", "Dual sword combat style"], "arc_introduced": "Tsuzumi Mansion Arc" },
-  { "id": "ds_kanao", "name": "Kanao Tsuyuri", "anime_source": "Demon Slayer", "role": "side", "power_tier": 3, "abilities": ["Flower Breathing techniques", "Superhuman eyesight", "Enhanced physical prowess"], "arc_introduced": "Final Selection Arc" },
-  { "id": "ds_genya", "name": "Genya Shinazugawa", "anime_source": "Demon Slayer", "role": "side", "power_tier": 3, "abilities": ["Demonic consumption and regeneration", "Marksmanship (double-barreled shotgun)", "Nichirin Wakizashi combat"], "arc_introduced": "Final Selection Arc" },
-  { "id": "ds_giyu", "name": "Giyu Tomioka", "anime_source": "Demon Slayer", "role": "side", "power_tier": 5, "abilities": ["Water Breathing techniques", "Dead Calm (11th Form)", "Enhanced speed and reflexes"], "arc_introduced": "Final Selection Arc" },
-  { "id": "ds_shinobu", "name": "Shinobu Kocho", "anime_source": "Demon Slayer", "role": "side", "power_tier": 5, "abilities": ["Insect Breathing techniques", "Wisteria poison expertise", "Immense thrusting speed"], "arc_introduced": "Mount Natagumo Arc" },
-  { "id": "ds_kyojuro", "name": "Kyojuro Rengoku", "anime_source": "Demon Slayer", "role": "side", "power_tier": 5, "abilities": ["Flame Breathing techniques", "Immense physical strength", "Enhanced spiritual core"], "arc_introduced": "Rehabilitation Training Arc" },
-  { "id": "ds_tengen", "name": "Tengen Uzui", "anime_source": "Demon Slayer", "role": "side", "power_tier": 5, "abilities": ["Sound Breathing techniques", "Shinobi training and poison resistance", "Musical Score technique"], "arc_introduced": "Rehabilitation Training Arc" },
-  { "id": "ds_mitsuri", "name": "Mitsuri Kanroji", "anime_source": "Demon Slayer", "role": "side", "power_tier": 5, "abilities": ["Love Breathing techniques", "Abnormal muscle density", "Whip-like sword proficiency"], "arc_introduced": "Rehabilitation Training Arc" },
-  { "id": "ds_muichiro", "name": "Muichiro Tokito", "anime_source": "Demon Slayer", "role": "side", "power_tier": 5, "abilities": ["Mist Breathing techniques", "Omnipresent Rage", "Transparent World access"], "arc_introduced": "Rehabilitation Training Arc" },
-  { "id": "ds_gyomei", "name": "Gyomei Himejima", "anime_source": "Demon Slayer", "role": "side", "power_tier": 5, "abilities": ["Stone Breathing techniques", "Peak human physical strength", "Repetitive Action technique"], "arc_introduced": "Rehabilitation Training Arc" },
-  { "id": "ds_obanai", "name": "Obanai Iguro", "anime_source": "Demon Slayer", "role": "side", "power_tier": 5, "abilities": ["Serpent Breathing techniques", "Kaburamaru (snake companion) assistance", "Curved sword manipulation"], "arc_introduced": "Rehabilitation Training Arc" },
-  { "id": "ds_sanemi", "name": "Sanemi Shinazugawa", "anime_source": "Demon Slayer", "role": "side", "power_tier": 5, "abilities": ["Wind Breathing techniques", "Marechi (rare blood) intoxication", "Immense pain tolerance"], "arc_introduced": "Rehabilitation Training Arc" },
-  { "id": "ds_muzan", "name": "Muzan Kibutsuji", "anime_source": "Demon Slayer", "role": "antagonist", "power_tier": 5, "abilities": ["Demon transformation and biokinesis", "Blood Demon Arts", "Immortality and cell manipulation"], "arc_introduced": "Asakusa Arc" },
-  { "id": "ds_kokushibo", "name": "Kokushibo", "anime_source": "Demon Slayer", "role": "antagonist", "power_tier": 5, "abilities": ["Moon Breathing techniques", "Demon transformation and regeneration", "Flesh sword generation"], "arc_introduced": "Swordsmith Village Arc" },
-  { "id": "ds_doma", "name": "Doma", "anime_source": "Demon Slayer", "role": "antagonist", "power_tier": 5, "abilities": ["Blood Demon Art (Cryokinesis/Ice manipulation)", "Demon transformation and regeneration", "Lethal frost inhalation"], "arc_introduced": "Entertainment District Arc" },
-  { "id": "ds_akaza", "name": "Akaza", "anime_source": "Demon Slayer", "role": "antagonist", "power_tier": 5, "abilities": ["Destructive Death Martial Arts", "Compass Needle (spirit detection)", "Extreme regeneration and resilience"], "arc_introduced": "Mugen Train Arc" },
-  { "id": "ds_hantengu", "name": "Hantengu", "anime_source": "Demon Slayer", "role": "antagonist", "power_tier": 5, "abilities": ["Emotion manifestation (clones)", "Size alteration", "Wood and sonic manipulation"], "arc_introduced": "Swordsmith Village Arc" },
-  { "id": "ds_gyokko", "name": "Gyokko", "anime_source": "Demon Slayer", "role": "antagonist", "power_tier": 5, "abilities": ["Porcelain vase teleportation", "Aquatic demon summoning", "Matter transmutation (fish touch)"], "arc_introduced": "Swordsmith Village Arc" },
-  { "id": "ds_daki", "name": "Daki", "anime_source": "Demon Slayer", "role": "antagonist", "power_tier": 5, "abilities": ["Sentient Obi manipulation", "Demon transformation and regeneration", "Core sharing with Gyutaro"], "arc_introduced": "Entertainment District Arc" },
-  { "id": "ds_gyutaro", "name": "Gyutaro", "anime_source": "Demon Slayer", "role": "antagonist", "power_tier": 5, "abilities": ["Flying Blood Sickles", "Lethal poison generation", "Core detachment (shared with Daki)"], "arc_introduced": "Entertainment District Arc" },
-  { "id": "ds_enmu", "name": "Enmu", "anime_source": "Demon Slayer", "role": "antagonist", "power_tier": 4, "abilities": ["Sleep manipulation", "Dream manipulation and core destruction", "Flesh merging with objects"], "arc_introduced": "Rehabilitation Training Arc" },
-  { "id": "ds_rui", "name": "Rui", "anime_source": "Demon Slayer", "role": "antagonist", "power_tier": 4, "abilities": ["Steel thread manipulation", "Blood Demon Art (Cutting Thread Cage)", "Demon family power distribution"], "arc_introduced": "Mount Natagumo Arc" },
-  { "id": "ds_kyogai", "name": "Kyogai", "anime_source": "Demon Slayer", "role": "antagonist", "power_tier": 3, "abilities": ["Tsuzumi drumming", "Spatial manipulation (rotating rooms)", "Invisible slashing attacks"], "arc_introduced": "Tsuzumi Mansion Arc" },
-  { "id": "ds_susamaru", "name": "Susamaru", "anime_source": "Demon Slayer", "role": "antagonist", "power_tier": 2, "abilities": ["Temari (handball) manipulation", "Multi-armed combat", "Enhanced physical strength"], "arc_introduced": "Asakusa Arc" },
-  { "id": "ds_yahaba", "name": "Yahaba", "anime_source": "Demon Slayer", "role": "antagonist", "power_tier": 2, "abilities": ["Koketsu Arrow manipulation", "Vector control", "Enhanced tracking vision"], "arc_introduced": "Asakusa Arc" },
-  { "id": "ds_nakime", "name": "Nakime", "anime_source": "Demon Slayer", "role": "antagonist", "power_tier": 4, "abilities": ["Infinity Castle manipulation", "Space manipulation via Biwa", "Ocular detachment and spying"], "arc_introduced": "Rehabilitation Training Arc" },
-  { "id": "ds_kaigaku", "name": "Kaigaku", "anime_source": "Demon Slayer", "role": "antagonist", "power_tier": 5, "abilities": ["Thunder Breathing techniques (corrupted)", "Flesh manipulation", "Electro-kinesis (black lightning)"], "arc_introduced": "Infinity Castle Arc" },
-  { "id": "ds_urokodaki", "name": "Sakonji Urokodaki", "anime_source": "Demon Slayer", "role": "supporting", "power_tier": 4, "abilities": ["Water Breathing master", "Trap making and survivalism", "Enhanced smell"], "arc_introduced": "Final Selection Arc" },
-  { "id": "ds_sabito", "name": "Sabito", "anime_source": "Demon Slayer", "role": "supporting", "power_tier": 3, "abilities": ["Water Breathing techniques", "Swordsmanship prodigy", "Spirit manifestation"], "arc_introduced": "Final Selection Arc" },
-  { "id": "ds_makomo", "name": "Makomo", "anime_source": "Demon Slayer", "role": "supporting", "power_tier": 2, "abilities": ["Water Breathing techniques", "High agility", "Spirit manifestation"], "arc_introduced": "Final Selection Arc" },
-  { "id": "ds_haganezuka", "name": "Hotaru Haganezuka", "anime_source": "Demon Slayer", "role": "supporting", "power_tier": 1, "abilities": ["Master swordsmithing", "Extreme dedication and focus", "High physical durability"], "arc_introduced": "Final Selection Arc" },
-  { "id": "ds_tamayo", "name": "Tamayo", "anime_source": "Demon Slayer", "role": "supporting", "power_tier": 3, "abilities": ["Demon medicine expertise", "Blood Demon Art (Bewitching Blood)", "Muzan's curse removal"], "arc_introduced": "Asakusa Arc" },
-  { "id": "ds_yushiro", "name": "Yushiro", "anime_source": "Demon Slayer", "role": "supporting", "power_tier": 2, "abilities": ["Paper talisman manipulation", "Invisibility and illusions", "Mind reading and vision sharing"], "arc_introduced": "Asakusa Arc" },
-  { "id": "ds_murata", "name": "Murata", "anime_source": "Demon Slayer", "role": "supporting", "power_tier": 2, "abilities": ["Water Breathing (faint)", "Survival skills", "Standard demon-slaying combat"], "arc_introduced": "Mount Natagumo Arc" },
-  { "id": "ds_kagaya", "name": "Kagaya Ubuyashiki", "anime_source": "Demon Slayer", "role": "supporting", "power_tier": 1, "abilities": ["Soothing voice (charisma)", "Master tactician", "Foresight and intuition"], "arc_introduced": "Rehabilitation Training Arc" },
-  { "id": "ds_aoi", "name": "Aoi Kanzaki", "anime_source": "Demon Slayer", "role": "supporting", "power_tier": 2, "abilities": ["Medical expertise", "Rehabilitation training", "Basic Water Breathing (unused)"], "arc_introduced": "Rehabilitation Training Arc" },
-  { "id": "ds_suma", "name": "Suma", "anime_source": "Demon Slayer", "role": "supporting", "power_tier": 2, "abilities": ["Kunoichi training", "Kunai proficiency", "High agility"], "arc_introduced": "Entertainment District Arc" },
-  { "id": "ds_makio", "name": "Makio", "anime_source": "Demon Slayer", "role": "supporting", "power_tier": 2, "abilities": ["Kunoichi training", "Hand-to-hand combat", "Espionage"], "arc_introduced": "Entertainment District Arc" },
-  { "id": "ds_hinatsuru", "name": "Hinatsuru", "anime_source": "Demon Slayer", "role": "supporting", "power_tier": 2, "abilities": ["Kunoichi training", "Wisteria poison kunai", "Strategic analysis"], "arc_introduced": "Entertainment District Arc" },
-  { "id": "ds_kotetsu", "name": "Kotetsu", "anime_source": "Demon Slayer", "role": "supporting", "power_tier": 1, "abilities": ["Mechanical doll maintenance", "Harsh training methods", "Analytical combat skills"], "arc_introduced": "Swordsmith Village Arc" }
+  {
+    "id": "op_luffy",
+    "name": "Monkey D. Luffy",
+    "guess_names": [
+      "Luffey",
+      "Moneky D. Luffy",
+      "Straw Hat Luffy"
+    ],
+    "anime_source": "One Piece",
+    "role": "protagonist",
+    "power_tier": 5,
+    "abilities": [
+      "Gum-Gum powers (Devil Fruit)",
+      "Conqueror's Haki",
+      "Gear transformations"
+    ],
+    "arc_introduced": "East Blue (Romance Dawn)"
+  },
+  {
+    "id": "op_zoro",
+    "name": "Roronoa Zoro",
+    "guess_names": [
+      "Zoro",
+      "Zolo",
+      "Roronoa"
+    ],
+    "anime_source": "One Piece",
+    "role": "protagonist",
+    "power_tier": 4,
+    "abilities": [
+      "Three-Sword Style",
+      "Armament Haki",
+      "Superhuman strength"
+    ],
+    "arc_introduced": "East Blue"
+  },
+  {
+    "id": "op_sanji",
+    "name": "Vinsmoke Sanji",
+    "guess_names": [
+      "Sanji",
+      "Black Leg Sanji",
+      "Sanju"
+    ],
+    "anime_source": "One Piece",
+    "role": "protagonist",
+    "power_tier": 4,
+    "abilities": [
+      "Black Leg fighting style",
+      "Diable Jambe (fire kicks)",
+      "Observation Haki"
+    ],
+    "arc_introduced": "East Blue"
+  },
+  {
+    "id": "op_shanks",
+    "name": "Shanks",
+    "guess_names": [
+      "Shanx",
+      "Red Hair Shanks",
+      "Red-Haired Shanks"
+    ],
+    "anime_source": "One Piece",
+    "role": "side",
+    "power_tier": 5,
+    "abilities": [
+      "Conqueror's Haki",
+      "Master swordsman",
+      "Legendary presence"
+    ],
+    "arc_introduced": "Romance Dawn (prologue)"
+  },
+  {
+    "id": "op_ace",
+    "name": "Portgas D. Ace",
+    "guess_names": [
+      "Ace",
+      "Fire Fist Ace",
+      "Portgas Ace"
+    ],
+    "anime_source": "One Piece",
+    "role": "side",
+    "power_tier": 4,
+    "abilities": [
+      "Mera Mera no Mi (fire powers)",
+      "Conqueror's Haki",
+      "Logia-type intangibility"
+    ],
+    "arc_introduced": "Alabasta arc"
+  },
+  {
+    "id": "op_akainu",
+    "name": "Sakazuki (Akainu)",
+    "guess_names": [
+      "Akainu",
+      "Sakazuki",
+      "Red Dog"
+    ],
+    "anime_source": "One Piece",
+    "role": "antagonist",
+    "power_tier": 5,
+    "abilities": [
+      "Magu Magu no Mi (magma powers)",
+      "Absolute justice ideology",
+      "Logia-type"
+    ],
+    "arc_introduced": "Summit War (Marineford) arc"
+  },
+  {
+    "id": "op_sengoku",
+    "name": "Sengoku",
+    "guess_names": [
+      "Sengoku the Buddha",
+      "Sengoku Buddha"
+    ],
+    "anime_source": "One Piece",
+    "role": "side",
+    "power_tier": 5,
+    "abilities": [
+      "Hito Hito no Mi, Model: Daibutsu (Buddha powers)",
+      "Strategic leadership",
+      "Logia-type"
+    ],
+    "arc_introduced": "Summit War (Marineford) arc"
+  },
+  {
+    "id": "op_blackbeard",
+    "name": "Marshall D. Teach (Blackbeard)",
+    "guess_names": [
+      "Blackbeard",
+      "Marshall Teach",
+      "Teach"
+    ],
+    "anime_source": "One Piece",
+    "role": "antagonist",
+    "power_tier": 5,
+    "abilities": [
+      "Yami Yami no Mi (darkness powers)",
+      "Gura Gura no Mi (quake powers)",
+      "Ambitious cunning"
+    ],
+    "arc_introduced": "Post-Enies Lobby"
+  },
+  {
+    "id": "op_dracule",
+    "name": "Dracule Mihawk",
+    "guess_names": [
+      "Mihawk",
+      "Hawk Eyes",
+      "Dracule Mihawke"
+    ],
+    "anime_source": "One Piece",
+    "role": "side",
+    "power_tier": 5,
+    "abilities": [
+      "Master swordsman",
+      "Haki mastery",
+      "Calm and calculating demeanor"
+    ],
+    "arc_introduced": "Baratie arc"
+  },
+  {
+    "id": "op_doflamingo",
+    "name": "Donquixote Doflamingo",
+    "guess_names": [
+      "Doflamingo",
+      "Joker",
+      "Donquixote"
+    ],
+    "anime_source": "One Piece",
+    "role": "antagonist",
+    "power_tier": 5,
+    "abilities": [
+      "Ito Ito no Mi (string powers)",
+      "Manipulative leadership",
+      "Haki mastery"
+    ],
+    "arc_introduced": "Dressrosa arc"
+  },
+  {
+    "id": "op_kaido",
+    "name": "Kaido of the Beasts",
+    "guess_names": [
+      "Kaido",
+      "Kaidou"
+    ],
+    "anime_source": "One Piece",
+    "role": "antagonist",
+    "power_tier": 5,
+    "abilities": [
+      "Mythical Zoan-type (dragon form)",
+      "Immense physical strength",
+      "Haki mastery"
+    ],
+    "arc_introduced": "Wano Country arc"
+  },
+  {
+    "id": "op_marco",
+    "name": "Marco the Phoenix",
+    "guess_names": [
+      "Marco",
+      "Marco Phoenix"
+    ],
+    "anime_source": "One Piece",
+    "role": "side",
+    "power_tier": 4,
+    "abilities": [
+      "Tori Tori no Mi, Model: Phoenix (regeneration)",
+      "Strategic leadership",
+      "Haki mastery"
+    ],
+    "arc_introduced": "Summit War (Marineford) arc"
+  },
+  {
+    "id": "op_jinbe",
+    "name": "Jinbe",
+    "guess_names": [
+      "Jinbei",
+      "Jimbei"
+    ],
+    "anime_source": "One Piece",
+    "role": "protagonist",
+    "power_tier": 4,
+    "abilities": [
+      "Fish-Man Karate",
+      "Haki mastery",
+      "Strategic combat experience",
+      "Water manipulation"
+    ],
+    "arc_introduced": "Impel down"
+  },
+  {
+    "id": "op_eneru",
+    "name": "Enel (Eneru)",
+    "guess_names": [
+      "Enel",
+      "Eneru God"
+    ],
+    "anime_source": "One Piece",
+    "role": "antagonist",
+    "power_tier": 5,
+    "abilities": [
+      "Goro Goro no Mi (lightning powers)",
+      "Mantra (Observation Haki)",
+      "Electromagnetic manipulation"
+    ],
+    "arc_introduced": "Skypiea arc"
+  },
+  {
+    "id": "op_crocodile",
+    "name": "Sir Crocodile",
+    "guess_names": [
+      "Crocodile",
+      "Mr 0",
+      "Sir Crocodille"
+    ],
+    "anime_source": "One Piece",
+    "role": "antagonist",
+    "power_tier": 5,
+    "abilities": [
+      "Suna Suna no Mi (sand powers)",
+      "Strategic manipulation",
+      "Haki mastery"
+    ],
+    "arc_introduced": "Alabasta arc"
+  },
+  {
+    "id": "op_daz_bonez",
+    "name": "Daz Bones (Mr. 1)",
+    "guess_names": [
+      "Daz Bonez",
+      "Mr 1",
+      "Daz Bones"
+    ],
+    "anime_source": "One Piece",
+    "role": "antagonist",
+    "power_tier": 4,
+    "abilities": [
+      "Supersonic blade transformation",
+      "Enhanced durability",
+      "Combat experience"
+    ],
+    "arc_introduced": "Alabasta arc"
+  },
+  {
+    "id": "op_nami",
+    "name": "Nami",
+    "guess_names": [
+      "Nami cat burglar",
+      "Namii"
+    ],
+    "anime_source": "One Piece",
+    "role": "protagonist",
+    "power_tier": 3,
+    "abilities": [
+      "Weather manipulation via Clima-Tact",
+      "Cartography and navigation expertise",
+      "Strategic combat support"
+    ],
+    "arc_introduced": "Orange Town arc"
+  },
+  {
+    "id": "op_sabo",
+    "name": "Sabo",
+    "guess_names": [
+      "Sabo Revolutionary",
+      "Sabou"
+    ],
+    "anime_source": "One Piece",
+    "role": "protagonist",
+    "power_tier": 4,
+    "abilities": [
+      "Mera Mera no Mi (fire powers)",
+      "Revolutionary Army leadership",
+      "Haki mastery"
+    ],
+    "arc_introduced": "Post-Enies Lobby"
+  },
+  {
+    "id": "hq_hinata",
+    "name": "Shoyo Hinata",
+    "guess_names": [
+      "Hinata Shoyo",
+      "Shouyou Hinata",
+      "Shoyo"
+    ],
+    "anime_source": "Haikyuu",
+    "role": "protagonist",
+    "power_tier": 3,
+    "abilities": [
+      "Explosive jumping power",
+      "Quick-attack spike",
+      "Relentless stamina"
+    ],
+    "arc_introduced": "Karasuno's Revival"
+  },
+  {
+    "id": "hq_kageyama",
+    "name": "Tobio Kageyama",
+    "guess_names": [
+      "Kageyama Tobio",
+      "King of the Court",
+      "Tobio"
+    ],
+    "anime_source": "Haikyuu",
+    "role": "protagonist",
+    "power_tier": 4,
+    "abilities": [
+      "Precision setting",
+      "Fast-paced sets",
+      "High volleyball IQ"
+    ],
+    "arc_introduced": "Karasuno's Revival"
+  },
+  {
+    "id": "hq_sugawara",
+    "name": "Koshi Sugawara",
+    "guess_names": [
+      "Suga",
+      "Koushi Sugawara"
+    ],
+    "anime_source": "Haikyuu",
+    "role": "side",
+    "power_tier": 3,
+    "abilities": [
+      "Steady, reliable setting",
+      "Team morale support",
+      "Accurate serves"
+    ],
+    "arc_introduced": "Karasuno's Revival"
+  },
+  {
+    "id": "hq_ukai",
+    "name": "Keishin Ukai",
+    "guess_names": [
+      "Coach Ukai",
+      "Ukai Keishin"
+    ],
+    "anime_source": "Haikyuu",
+    "role": "side",
+    "power_tier": 3,
+    "abilities": [
+      "Strategic coaching",
+      "Inherited volleyball knowledge",
+      "Match analysis"
+    ],
+    "arc_introduced": "Karasuno's Revival"
+  },
+  {
+    "id": "hq_oikawa",
+    "name": "Toru Oikawa",
+    "guess_names": [
+      "Oikawa Tooru",
+      "Toru Oikawa",
+      "Oikawa"
+    ],
+    "anime_source": "Haikyuu",
+    "role": "antagonist",
+    "power_tier": 4,
+    "abilities": [
+      "Elite serving",
+      "Master setter",
+      "Tactical genius"
+    ],
+    "arc_introduced": "Interhigh Preliminaries"
+  },
+  {
+    "id": "hq_kenma",
+    "name": "Kenma Kozume",
+    "guess_names": [
+      "Kozume Kenma",
+      "Kenma"
+    ],
+    "anime_source": "Haikyuu",
+    "role": "side",
+    "power_tier": 3,
+    "abilities": [
+      "Game-analysis mindset",
+      "Efficient low-effort setting",
+      "Reads opponents quickly"
+    ],
+    "arc_introduced": "Tokyo Expedition"
+  },
+  {
+    "id": "bl_isagi",
+    "name": "Yoichi Isagi",
+    "guess_names": [
+      "Isagi Yoichi",
+      "Isagi"
+    ],
+    "anime_source": "Blue Lock",
+    "role": "protagonist",
+    "power_tier": 4,
+    "abilities": [
+      "Field vision / spatial awareness",
+      "Adaptive playstyle",
+      "Direct shot"
+    ],
+    "arc_introduced": "Introduction Arc"
+  },
+  {
+    "id": "bl_bachira",
+    "name": "Meguru Bachira",
+    "guess_names": [
+      "Bachira Meguru",
+      "Bachira"
+    ],
+    "anime_source": "Blue Lock",
+    "role": "protagonist",
+    "power_tier": 4,
+    "abilities": [
+      "Unpredictable dribbling",
+      "Creative improvisation",
+      "Flow-state play"
+    ],
+    "arc_introduced": "Introduction Arc"
+  },
+  {
+    "id": "bl_kunigami",
+    "name": "Rensuke Kunigami",
+    "guess_names": [
+      "Kunigami Rensuke",
+      "Kunigami"
+    ],
+    "anime_source": "Blue Lock",
+    "role": "side",
+    "power_tier": 4,
+    "abilities": [
+      "Powerful headers/shots",
+      "Physical strength",
+      "Team-first playstyle"
+    ],
+    "arc_introduced": "Introduction Arc"
+  },
+  {
+    "id": "bl_chigiri",
+    "name": "Hyoma Chigiri",
+    "guess_names": [
+      "Chigiri Hyoma",
+      "Chigiri"
+    ],
+    "anime_source": "Blue Lock",
+    "role": "side",
+    "power_tier": 4,
+    "abilities": [
+      "Explosive speed",
+      "Dribbling precision",
+      "Comeback mentality"
+    ],
+    "arc_introduced": "Introduction Arc"
+  },
+  {
+    "id": "bl_ego",
+    "name": "Jinpachi Ego",
+    "guess_names": [
+      "Ego Jinpachi",
+      "Coach Ego"
+    ],
+    "anime_source": "Blue Lock",
+    "role": "side",
+    "power_tier": 3,
+    "abilities": [
+      "Talent evaluation",
+      "Manipulative coaching",
+      "Ruthless training design"
+    ],
+    "arc_introduced": "Introduction Arc"
+  },
+  {
+    "id": "bl_gagamaru",
+    "name": "Gin Gagamaru",
+    "guess_names": [
+      "Gagamaru Gin",
+      "Gagamaru"
+    ],
+    "anime_source": "Blue Lock",
+    "role": "side",
+    "power_tier": 3,
+    "abilities": [
+      "Acrobatic saves",
+      "Extreme reflexes",
+      "Unorthodox shot-blocking"
+    ],
+    "arc_introduced": "Introduction Arc"
+  },
+  {
+    "id": "bl_raichi",
+    "name": "Jingo Raichi",
+    "guess_names": [
+      "Raichi Jingo",
+      "Raichi"
+    ],
+    "anime_source": "Blue Lock",
+    "role": "side",
+    "power_tier": 3,
+    "abilities": [
+      "Infinite stamina",
+      "Man-marking",
+      "Aggressive defense"
+    ],
+    "arc_introduced": "Introduction Arc"
+  },
+  {
+    "id": "bl_sae",
+    "name": "Sae Itoshi",
+    "guess_names": [
+      "Itoshi Sae",
+      "Sae"
+    ],
+    "anime_source": "Blue Lock",
+    "role": "antagonist",
+    "power_tier": 5,
+    "abilities": [
+      "World-class passing",
+      "Beautiful ball control",
+      "Calculated dribbling"
+    ],
+    "arc_introduced": "Introduction Arc"
+  },
+  {
+    "id": "bl_nagi",
+    "name": "Seishiro Nagi",
+    "guess_names": [
+      "Nagi Seishiro",
+      "Nagi"
+    ],
+    "anime_source": "Blue Lock",
+    "role": "side",
+    "power_tier": 5,
+    "abilities": [
+      "Genius ball trapping",
+      "Unorthodox volleys",
+      "Extreme flexibility"
+    ],
+    "arc_introduced": "First Selection Arc"
+  },
+  {
+    "id": "bl_reo",
+    "name": "Reo Mikage",
+    "guess_names": [
+      "Mikage Reo",
+      "Reo"
+    ],
+    "anime_source": "Blue Lock",
+    "role": "side",
+    "power_tier": 4,
+    "abilities": [
+      "Chameleon copy ability",
+      "Balanced physical stats",
+      "Tactical playmaking"
+    ],
+    "arc_introduced": "First Selection Arc"
+  },
+  {
+    "id": "bl_barou",
+    "name": "Shoei Barou",
+    "guess_names": [
+      "Barou Shoei",
+      "Barou"
+    ],
+    "anime_source": "Blue Lock",
+    "role": "side",
+    "power_tier": 4,
+    "abilities": [
+      "Villainous playstyle",
+      "Powerful chop dribble",
+      "Long-range curve shots"
+    ],
+    "arc_introduced": "First Selection Arc"
+  },
+  {
+    "id": "bl_zantetsu",
+    "name": "Zantetsu Tsurugi",
+    "guess_names": [
+      "Tsurugi Zantetsu",
+      "Zantetsu"
+    ],
+    "anime_source": "Blue Lock",
+    "role": "side",
+    "power_tier": 3,
+    "abilities": [
+      "Explosive acceleration",
+      "Left-footed curve shots",
+      "High-speed pressing"
+    ],
+    "arc_introduced": "First Selection Arc"
+  },
+  {
+    "id": "bl_niko",
+    "name": "Ikki Niko",
+    "guess_names": [
+      "Niko Ikki",
+      "Niko"
+    ],
+    "anime_source": "Blue Lock",
+    "role": "side",
+    "power_tier": 3,
+    "abilities": [
+      "Spatial awareness",
+      "Watchtower defense",
+      "Interception"
+    ],
+    "arc_introduced": "First Selection Arc"
+  },
+  {
+    "id": "bl_rin",
+    "name": "Rin Itoshi",
+    "guess_names": [
+      "Itoshi Rin",
+      "Rin"
+    ],
+    "anime_source": "Blue Lock",
+    "role": "antagonist",
+    "power_tier": 5,
+    "abilities": [
+      "Elite technical skill",
+      "Perfectionist ball control",
+      "Puppeteer playmaking"
+    ],
+    "arc_introduced": "Second Selection Arc"
+  },
+  {
+    "id": "bl_aryu",
+    "name": "Jyubei Aryu",
+    "guess_names": [
+      "Aryu Jyubei",
+      "Aryu"
+    ],
+    "anime_source": "Blue Lock",
+    "role": "side",
+    "power_tier": 3,
+    "abilities": [
+      "Aerial superiority",
+      "Long limb reach",
+      "Glamorous trapping"
+    ],
+    "arc_introduced": "Second Selection Arc"
+  },
+  {
+    "id": "bl_tokimitsu",
+    "name": "Aoshi Tokimitsu",
+    "guess_names": [
+      "Tokimitsu Aoshi",
+      "Tokimitsu"
+    ],
+    "anime_source": "Blue Lock",
+    "role": "side",
+    "power_tier": 3,
+    "abilities": [
+      "Anxious stamina",
+      "Overwhelming physical strength",
+      "Unstoppable charging"
+    ],
+    "arc_introduced": "Second Selection Arc"
+  },
+  {
+    "id": "bl_shidou",
+    "name": "Ryusei Shidou",
+    "guess_names": [
+      "Shidou Ryusei",
+      "Shidou"
+    ],
+    "anime_source": "Blue Lock",
+    "role": "antagonist",
+    "power_tier": 5,
+    "abilities": [
+      "Extreme spatial penalty box awareness",
+      "Acrobatic scoring",
+      "Aggressive instincts"
+    ],
+    "arc_introduced": "Second Selection Arc"
+  },
+  {
+    "id": "bl_karasu",
+    "name": "Tabito Karasu",
+    "guess_names": [
+      "Karasu Tabito",
+      "Karasu"
+    ],
+    "anime_source": "Blue Lock",
+    "role": "side",
+    "power_tier": 4,
+    "abilities": [
+      "Analytical ball keeping",
+      "Targeting weak links",
+      "Midfield control"
+    ],
+    "arc_introduced": "Third Selection Arc"
+  },
+  {
+    "id": "bl_otoya",
+    "name": "Eita Otoya",
+    "guess_names": [
+      "Otoya Eita",
+      "Otoya"
+    ],
+    "anime_source": "Blue Lock",
+    "role": "side",
+    "power_tier": 4,
+    "abilities": [
+      "Stealth off-the-ball movements",
+      "High agility",
+      "Ninja-like blind spot exploitation"
+    ],
+    "arc_introduced": "Third Selection Arc"
+  },
+  {
+    "id": "bl_yukimiya",
+    "name": "Kenyu Yukimiya",
+    "guess_names": [
+      "Yukimiya Kenyu",
+      "Yukimiya"
+    ],
+    "anime_source": "Blue Lock",
+    "role": "side",
+    "power_tier": 4,
+    "abilities": [
+      "Street-style dribbling",
+      "Gyro shot",
+      "1v1 Emperor"
+    ],
+    "arc_introduced": "Third Selection Arc"
+  },
+  {
+    "id": "bl_hiori",
+    "name": "Yo Hiori",
+    "guess_names": [
+      "Hiori Yo",
+      "Hiori"
+    ],
+    "anime_source": "Blue Lock",
+    "role": "side",
+    "power_tier": 3,
+    "abilities": [
+      "Pinpoint passing",
+      "Calm field analysis",
+      "Reflexive vision"
+    ],
+    "arc_introduced": "Third Selection Arc"
+  },
+  {
+    "id": "bl_aiku",
+    "name": "Oliver Aiku",
+    "guess_names": [
+      "Aiku Oliver",
+      "Aiku"
+    ],
+    "anime_source": "Blue Lock",
+    "role": "antagonist",
+    "power_tier": 4,
+    "abilities": [
+      "Total defense coordination",
+      "High spatial awareness",
+      "Physical dominance"
+    ],
+    "arc_introduced": "U-20 Arc"
+  },
+  {
+    "id": "bl_sendo",
+    "name": "Shuto Sendo",
+    "guess_names": [
+      "Sendo Shuto",
+      "Sendo"
+    ],
+    "anime_source": "Blue Lock",
+    "role": "antagonist",
+    "power_tier": 3,
+    "abilities": [
+      "Ace striker positioning",
+      "Rebound reaction",
+      "Team synergy"
+    ],
+    "arc_introduced": "U-20 Arc"
+  },
+  {
+    "id": "bc_asta",
+    "name": "Asta",
+    "guess_names": [
+      "Asta Black Clover",
+      "Astaa"
+    ],
+    "anime_source": "Black Clover",
+    "role": "protagonist",
+    "power_tier": 4,
+    "abilities": [
+      "Anti-magic swordsmanship",
+      "Devil-fused strength",
+      "Immense willpower"
+    ],
+    "arc_introduced": "Introduction / grimoire acquisition"
+  },
+  {
+    "id": "bc_yuno",
+    "name": "Yuno",
+    "guess_names": [
+      "Yuno Grinberryall",
+      "Yunno"
+    ],
+    "anime_source": "Black Clover",
+    "role": "protagonist",
+    "power_tier": 4,
+    "abilities": [
+      "Wind magic",
+      "Spirit magic (Sylph)",
+      "Elite magical control"
+    ],
+    "arc_introduced": "Introduction / grimoire acquisition"
+  },
+  {
+    "id": "bc_yami",
+    "name": "Yami Sukehiro",
+    "guess_names": [
+      "Captain Yami",
+      "Sukehiro Yami"
+    ],
+    "anime_source": "Black Clover",
+    "role": "side",
+    "power_tier": 5,
+    "abilities": [
+      "Dark magic",
+      "Master swordsman",
+      "Mana manipulation"
+    ],
+    "arc_introduced": "Black Bulls introduction"
+  },
+  {
+    "id": "bc_klaus",
+    "name": "Klaus Lunettes",
+    "guess_names": [
+      "Klaus",
+      "Lunettes Klaus"
+    ],
+    "anime_source": "Black Clover",
+    "role": "side",
+    "power_tier": 3,
+    "abilities": [
+      "Disciplined swordsmanship",
+      "Rule-abiding magic style",
+      "Golden Dawn training"
+    ],
+    "arc_introduced": "Golden Dawn introduction"
+  },
+  {
+    "id": "bc_noelle",
+    "name": "Noelle Silva",
+    "guess_names": [
+      "Noelle",
+      "Silva Noelle"
+    ],
+    "anime_source": "Black Clover",
+    "role": "side",
+    "power_tier": 4,
+    "abilities": [
+      "Water magic",
+      "Royal-family mana",
+      "Growing control of powerful spells"
+    ],
+    "arc_introduced": "Black Bulls introduction"
+  },
+  {
+    "id": "bc_julius",
+    "name": "Julius Novachrono",
+    "guess_names": [
+      "Wizard King Julius",
+      "Julius Novachrono"
+    ],
+    "anime_source": "Black Clover",
+    "role": "side",
+    "power_tier": 5,
+    "abilities": [
+      "Time magic",
+      "Wizard King authority",
+      "Strategic leadership"
+    ],
+    "arc_introduced": "Wizard King introduction"
+  },
+  {
+    "id": "bc_levin",
+    "name": "Levin",
+    "guess_names": [
+      "Levin Black Clover",
+      "Levine"
+    ],
+    "anime_source": "Black Clover",
+    "role": "side",
+    "power_tier": 3,
+    "abilities": [
+      "Lightning magic",
+      "Agile combat style",
+      "Quick spell casting"
+    ],
+    "arc_introduced": "Royal Knights Selection arc"
+  },
+  {
+    "id": "bc_zenon",
+    "name": "Zenon Zogratis",
+    "guess_names": [
+      "Zenon",
+      "Zogratis Zenon"
+    ],
+    "anime_source": "Black Clover",
+    "role": "antagonist",
+    "power_tier": 5,
+    "abilities": [
+      "Bone magic",
+      "Devil possession (Lucifero)",
+      "Strategic combat"
+    ],
+    "arc_introduced": "Spade Kingdom arc"
+  },
+  {
+    "id": "bc_dante",
+    "name": "Dante Zogratis",
+    "guess_names": [
+      "Dante",
+      "Zogratis Dante"
+    ],
+    "anime_source": "Black Clover",
+    "role": "antagonist",
+    "power_tier": 5,
+    "abilities": [
+      "Gravity magic",
+      "Devil possession (Lucifero)",
+      "Tactical manipulation"
+    ],
+    "arc_introduced": "Spade Kingdom arc"
+  },
+  {
+    "id": "bc_vernica",
+    "name": "Vernica Zogratis",
+    "guess_names": [
+      "Vanica",
+      "Vernica",
+      "Zogratis Vernica"
+    ],
+    "anime_source": "Black Clover",
+    "role": "antagonist",
+    "power_tier": 5,
+    "abilities": [
+      "Spatial magic",
+      "Devil possession (Lucifero)",
+      "Strategic deception"
+    ],
+    "arc_introduced": "Spade Kingdom arc"
+  },
+  {
+    "id": "bc_liebe",
+    "name": "Liebe",
+    "guess_names": [
+      "Liebe devil",
+      "Leibe"
+    ],
+    "anime_source": "Black Clover",
+    "role": "side",
+    "power_tier": 4,
+    "abilities": [
+      "Anti-magic powers",
+      "Devil-fused combat",
+      "Protective loyalty to Asta"
+    ],
+    "arc_introduced": "Spade Kingdom arc"
+  },
+  {
+    "id": "dn_light",
+    "name": "Light Yagami",
+    "guess_names": [
+      "Kira",
+      "Yagami Light"
+    ],
+    "anime_source": "Death Note",
+    "role": "protagonist",
+    "power_tier": 5,
+    "abilities": [
+      "Death Note ownership",
+      "Genius strategist",
+      "Master manipulator"
+    ],
+    "arc_introduced": "Introduction / early investigation"
+  },
+  {
+    "id": "dn_l",
+    "name": "L",
+    "guess_names": [
+      "L Lawliet",
+      "Lawliet"
+    ],
+    "anime_source": "Death Note",
+    "role": "protagonist",
+    "power_tier": 5,
+    "abilities": [
+      "Elite deduction",
+      "Unconventional investigative methods",
+      "Psychological analysis"
+    ],
+    "arc_introduced": "Introduction / early investigation"
+  },
+  {
+    "id": "dn_ryuk",
+    "name": "Ryuk",
+    "guess_names": [
+      "Ryuk shinigami",
+      "Ryuuku"
+    ],
+    "anime_source": "Death Note",
+    "role": "side",
+    "power_tier": 4,
+    "abilities": [
+      "Shinigami eyes",
+      "Death Note origin knowledge",
+      "Immunity to human death"
+    ],
+    "arc_introduced": "Introduction"
+  },
+  {
+    "id": "dn_misa",
+    "name": "Misa Amane",
+    "guess_names": [
+      "Second Kira",
+      "Amane Misa"
+    ],
+    "anime_source": "Death Note",
+    "role": "side",
+    "power_tier": 3,
+    "abilities": [
+      "Second Death Note ownership",
+      "Traded shinigami eyes",
+      "Devoted loyalty to Light"
+    ],
+    "arc_introduced": "Second Kira arc"
+  },
+  {
+    "id": "dn_near",
+    "name": "Near",
+    "guess_names": [
+      "Nate River",
+      "L's successor"
+    ],
+    "anime_source": "Death Note",
+    "role": "side",
+    "power_tier": 4,
+    "abilities": [
+      "Elite deduction (L's successor)",
+      "Puzzle-solving mindset",
+      "Detached strategic thinking"
+    ],
+    "arc_introduced": "Post-L arc"
+  },
+  {
+    "id": "dn_soichiro",
+    "name": "Soichiro Yagami",
+    "guess_names": [
+      "Chief Yagami",
+      "Yagami Soichiro"
+    ],
+    "anime_source": "Death Note",
+    "role": "side",
+    "power_tier": 3,
+    "abilities": [
+      "Police investigative leadership",
+      "NPA task force command",
+      "Moral resolve"
+    ],
+    "arc_introduced": "Introduction / early investigation"
+  },
+  {
+    "id": "mha_deku",
+    "name": "Izuku Midoriya",
+    "guess_names": [
+      "Deku",
+      "Midoriya Izuku"
+    ],
+    "anime_source": "My Hero Academia",
+    "role": "protagonist",
+    "power_tier": 3,
+    "abilities": [
+      "One For All (inherited quirk)",
+      "Full Cowl technique",
+      "Analytical quirk knowledge"
+    ],
+    "arc_introduced": "U.A. entrance exam arc"
+  },
+  {
+    "id": "mha_bakugo",
+    "name": "Katsuki Bakugo",
+    "guess_names": [
+      "Kacchan",
+      "Bakugou Katsuki"
+    ],
+    "anime_source": "My Hero Academia",
+    "role": "protagonist",
+    "power_tier": 4,
+    "abilities": [
+      "Explosion quirk",
+      "Aggressive close combat",
+      "High combat instincts"
+    ],
+    "arc_introduced": "U.A. entrance exam arc"
+  },
+  {
+    "id": "mha_allmight",
+    "name": "All Might",
+    "guess_names": [
+      "Toshinori Yagi",
+      "Symbol of Peace"
+    ],
+    "anime_source": "My Hero Academia",
+    "role": "side",
+    "power_tier": 5,
+    "abilities": [
+      "One For All (original wielder)",
+      "Symbol of Peace presence",
+      "Peak physical power"
+    ],
+    "arc_introduced": "Introduction"
+  },
+  {
+    "id": "mha_todoroki",
+    "name": "Shoto Todoroki",
+    "guess_names": [
+      "Shouto Todoroki",
+      "Todoroki Shoto"
+    ],
+    "anime_source": "My Hero Academia",
+    "role": "protagonist",
+    "power_tier": 4,
+    "abilities": [
+      "Half-Cold Half-Hot quirk",
+      "Ice and fire manipulation",
+      "Elite combat technique"
+    ],
+    "arc_introduced": "Sports Festival arc"
+  },
+  {
+    "id": "mha_endeavor",
+    "name": "Enji Todoroki (Endeavor)",
+    "guess_names": [
+      "Endeavor",
+      "Enji Todoroki"
+    ],
+    "anime_source": "My Hero Academia",
+    "role": "side",
+    "power_tier": 5,
+    "abilities": [
+      "Hellflame quirk",
+      "No. 1 hero-level power",
+      "Relentless training discipline"
+    ],
+    "arc_introduced": "Introduction (early hero rankings)"
+  },
+  {
+    "id": "mha_shigaraki",
+    "name": "Tomura Shigaraki",
+    "guess_names": [
+      "Shigaraki",
+      "Tenko Shimura"
+    ],
+    "anime_source": "My Hero Academia",
+    "role": "antagonist",
+    "power_tier": 5,
+    "abilities": [
+      "Decay quirk",
+      "League of Villains leadership",
+      "Nihilistic destructive drive"
+    ],
+    "arc_introduced": "USJ attack arc"
+  },
+  {
+    "id": "mha_dabi",
+    "name": "Dabi",
+    "guess_names": [
+      "Dabi Touya",
+      "Touya Todoroki"
+    ],
+    "anime_source": "My Hero Academia",
+    "role": "antagonist",
+    "power_tier": 4,
+    "abilities": [
+      "Blueflame quirk",
+      "Pyrokinetic manipulation",
+      "Strategic villainy"
+    ],
+    "arc_introduced": "League of Villains arc"
+  },
+  {
+    "id": "mha_hawks",
+    "name": "Keigo Takami (Hawks)",
+    "guess_names": [
+      "Hawks",
+      "Keigo Takami"
+    ],
+    "anime_source": "My Hero Academia",
+    "role": "side",
+    "power_tier": 4,
+    "abilities": [
+      "Fierce wings for flight and offense",
+      "Intelligence gathering",
+      "Quick reflexes"
+    ],
+    "arc_introduced": "Pro Hero arc"
+  },
+  {
+    "id": "ds_tanjiro",
+    "name": "Tanjiro Kamado",
+    "guess_names": [
+      "Tanjirou",
+      "Kamado Tanjiro"
+    ],
+    "anime_source": "Demon Slayer",
+    "role": "protagonist",
+    "power_tier": 4,
+    "abilities": [
+      "Water Breathing techniques",
+      "Enhanced smell and perception",
+      "Sun Breathing (Hinokami Kagura)"
+    ],
+    "arc_introduced": "Final Selection Arc"
+  },
+  {
+    "id": "ds_nezuko",
+    "name": "Nezuko Kamado",
+    "guess_names": [
+      "Nezuko",
+      "Kamado Nezuko"
+    ],
+    "anime_source": "Demon Slayer",
+    "role": "side",
+    "power_tier": 4,
+    "abilities": [
+      "Demon transformation",
+      "Blood Demon Art (Exploding Blood)",
+      "Enhanced regeneration and strength"
+    ],
+    "arc_introduced": "Final Selection Arc"
+  },
+  {
+    "id": "ds_zenitsu",
+    "name": "Zenitsu Agatsuma",
+    "guess_names": [
+      "Zenitsu",
+      "Agatsuma Zenitsu"
+    ],
+    "anime_source": "Demon Slayer",
+    "role": "side",
+    "power_tier": 3,
+    "abilities": [
+      "Thunder Breathing techniques",
+      "Superhuman speed in sleep state",
+      "Heightened hearing"
+    ],
+    "arc_introduced": "Final Selection Arc"
+  },
+  {
+    "id": "ds_inosuke",
+    "name": "Inosuke Hashibira",
+    "guess_names": [
+      "Inosuke",
+      "Hashibira Inosuke"
+    ],
+    "anime_source": "Demon Slayer",
+    "role": "side",
+    "power_tier": 3,
+    "abilities": [
+      "Beast Breathing techniques",
+      "Enhanced senses and agility",
+      "Dual sword combat style"
+    ],
+    "arc_introduced": "Tsuzumi Mansion Arc"
+  },
+  {
+    "id": "ds_kanao",
+    "name": "Kanao Tsuyuri",
+    "guess_names": [
+      "Kanao",
+      "Tsuyuri Kanao"
+    ],
+    "anime_source": "Demon Slayer",
+    "role": "side",
+    "power_tier": 3,
+    "abilities": [
+      "Flower Breathing techniques",
+      "Superhuman eyesight",
+      "Enhanced physical prowess"
+    ],
+    "arc_introduced": "Final Selection Arc"
+  },
+  {
+    "id": "ds_genya",
+    "name": "Genya Shinazugawa",
+    "guess_names": [
+      "Genya",
+      "Shinazugawa Genya"
+    ],
+    "anime_source": "Demon Slayer",
+    "role": "side",
+    "power_tier": 3,
+    "abilities": [
+      "Demonic consumption and regeneration",
+      "Marksmanship (double-barreled shotgun)",
+      "Nichirin Wakizashi combat"
+    ],
+    "arc_introduced": "Final Selection Arc"
+  },
+  {
+    "id": "ds_giyu",
+    "name": "Giyu Tomioka",
+    "guess_names": [
+      "Giyuu",
+      "Tomioka Giyu"
+    ],
+    "anime_source": "Demon Slayer",
+    "role": "side",
+    "power_tier": 5,
+    "abilities": [
+      "Water Breathing techniques",
+      "Dead Calm (11th Form)",
+      "Enhanced speed and reflexes"
+    ],
+    "arc_introduced": "Final Selection Arc"
+  },
+  {
+    "id": "ds_shinobu",
+    "name": "Shinobu Kocho",
+    "guess_names": [
+      "Shinobu Kochou",
+      "Kocho Shinobu"
+    ],
+    "anime_source": "Demon Slayer",
+    "role": "side",
+    "power_tier": 5,
+    "abilities": [
+      "Insect Breathing techniques",
+      "Wisteria poison expertise",
+      "Immense thrusting speed"
+    ],
+    "arc_introduced": "Mount Natagumo Arc"
+  },
+  {
+    "id": "ds_kyojuro",
+    "name": "Kyojuro Rengoku",
+    "guess_names": [
+      "Rengoku",
+      "Kyojuro"
+    ],
+    "anime_source": "Demon Slayer",
+    "role": "side",
+    "power_tier": 5,
+    "abilities": [
+      "Flame Breathing techniques",
+      "Immense physical strength",
+      "Enhanced spiritual core"
+    ],
+    "arc_introduced": "Rehabilitation Training Arc"
+  },
+  {
+    "id": "ds_tengen",
+    "name": "Tengen Uzui",
+    "guess_names": [
+      "Uzui Tengen",
+      "Tengen"
+    ],
+    "anime_source": "Demon Slayer",
+    "role": "side",
+    "power_tier": 5,
+    "abilities": [
+      "Sound Breathing techniques",
+      "Shinobi training and poison resistance",
+      "Musical Score technique"
+    ],
+    "arc_introduced": "Rehabilitation Training Arc"
+  },
+  {
+    "id": "ds_mitsuri",
+    "name": "Mitsuri Kanroji",
+    "guess_names": [
+      "Kanroji Mitsuri",
+      "Mitsuri"
+    ],
+    "anime_source": "Demon Slayer",
+    "role": "side",
+    "power_tier": 5,
+    "abilities": [
+      "Love Breathing techniques",
+      "Abnormal muscle density",
+      "Whip-like sword proficiency"
+    ],
+    "arc_introduced": "Rehabilitation Training Arc"
+  },
+  {
+    "id": "ds_muichiro",
+    "name": "Muichiro Tokito",
+    "guess_names": [
+      "Tokito Muichiro",
+      "Muichiro"
+    ],
+    "anime_source": "Demon Slayer",
+    "role": "side",
+    "power_tier": 5,
+    "abilities": [
+      "Mist Breathing techniques",
+      "Omnipresent Rage",
+      "Transparent World access"
+    ],
+    "arc_introduced": "Rehabilitation Training Arc"
+  },
+  {
+    "id": "ds_gyomei",
+    "name": "Gyomei Himejima",
+    "guess_names": [
+      "Himejima Gyomei",
+      "Gyomei"
+    ],
+    "anime_source": "Demon Slayer",
+    "role": "side",
+    "power_tier": 5,
+    "abilities": [
+      "Stone Breathing techniques",
+      "Peak human physical strength",
+      "Repetitive Action technique"
+    ],
+    "arc_introduced": "Rehabilitation Training Arc"
+  },
+  {
+    "id": "ds_obanai",
+    "name": "Obanai Iguro",
+    "guess_names": [
+      "Iguro Obanai",
+      "Obanai"
+    ],
+    "anime_source": "Demon Slayer",
+    "role": "side",
+    "power_tier": 5,
+    "abilities": [
+      "Serpent Breathing techniques",
+      "Kaburamaru (snake companion) assistance",
+      "Curved sword manipulation"
+    ],
+    "arc_introduced": "Rehabilitation Training Arc"
+  },
+  {
+    "id": "ds_sanemi",
+    "name": "Sanemi Shinazugawa",
+    "guess_names": [
+      "Shinazugawa Sanemi",
+      "Sanemi"
+    ],
+    "anime_source": "Demon Slayer",
+    "role": "side",
+    "power_tier": 5,
+    "abilities": [
+      "Wind Breathing techniques",
+      "Marechi (rare blood) intoxication",
+      "Immense pain tolerance"
+    ],
+    "arc_introduced": "Rehabilitation Training Arc"
+  },
+  {
+    "id": "ds_muzan",
+    "name": "Muzan Kibutsuji",
+    "guess_names": [
+      "Kibutsuji Muzan",
+      "Muzan"
+    ],
+    "anime_source": "Demon Slayer",
+    "role": "antagonist",
+    "power_tier": 5,
+    "abilities": [
+      "Demon transformation and biokinesis",
+      "Blood Demon Arts",
+      "Immortality and cell manipulation"
+    ],
+    "arc_introduced": "Asakusa Arc"
+  },
+  {
+    "id": "ds_kokushibo",
+    "name": "Kokushibo",
+    "guess_names": [
+      "Kokushibou",
+      "Michikatsu"
+    ],
+    "anime_source": "Demon Slayer",
+    "role": "antagonist",
+    "power_tier": 5,
+    "abilities": [
+      "Moon Breathing techniques",
+      "Demon transformation and regeneration",
+      "Flesh sword generation"
+    ],
+    "arc_introduced": "Swordsmith Village Arc"
+  },
+  {
+    "id": "ds_doma",
+    "name": "Doma",
+    "guess_names": [
+      "Doma upper 2",
+      "Domaa"
+    ],
+    "anime_source": "Demon Slayer",
+    "role": "antagonist",
+    "power_tier": 5,
+    "abilities": [
+      "Blood Demon Art (Cryokinesis/Ice manipulation)",
+      "Demon transformation and regeneration",
+      "Lethal frost inhalation"
+    ],
+    "arc_introduced": "Entertainment District Arc"
+  },
+  {
+    "id": "ds_akaza",
+    "name": "Akaza",
+    "guess_names": [
+      "Akaza upper 3",
+      "Hakuji"
+    ],
+    "anime_source": "Demon Slayer",
+    "role": "antagonist",
+    "power_tier": 5,
+    "abilities": [
+      "Destructive Death Martial Arts",
+      "Compass Needle (spirit detection)",
+      "Extreme regeneration and resilience"
+    ],
+    "arc_introduced": "Mugen Train Arc"
+  },
+  {
+    "id": "ds_hantengu",
+    "name": "Hantengu",
+    "guess_names": [
+      "Hantengu upper 4",
+      "Hantenguu"
+    ],
+    "anime_source": "Demon Slayer",
+    "role": "antagonist",
+    "power_tier": 5,
+    "abilities": [
+      "Emotion manifestation (clones)",
+      "Size alteration",
+      "Wood and sonic manipulation"
+    ],
+    "arc_introduced": "Swordsmith Village Arc"
+  },
+  {
+    "id": "ds_gyokko",
+    "name": "Gyokko",
+    "guess_names": [
+      "Gyokko upper 5",
+      "Gyokkou"
+    ],
+    "anime_source": "Demon Slayer",
+    "role": "antagonist",
+    "power_tier": 5,
+    "abilities": [
+      "Porcelain vase teleportation",
+      "Aquatic demon summoning",
+      "Matter transmutation (fish touch)"
+    ],
+    "arc_introduced": "Swordsmith Village Arc"
+  },
+  {
+    "id": "ds_daki",
+    "name": "Daki",
+    "guess_names": [
+      "Daki upper 6",
+      "Dakii"
+    ],
+    "anime_source": "Demon Slayer",
+    "role": "antagonist",
+    "power_tier": 5,
+    "abilities": [
+      "Sentient Obi manipulation",
+      "Demon transformation and regeneration",
+      "Core sharing with Gyutaro"
+    ],
+    "arc_introduced": "Entertainment District Arc"
+  },
+  {
+    "id": "ds_gyutaro",
+    "name": "Gyutaro",
+    "guess_names": [
+      "Gyutaro upper 6",
+      "Gyutarou"
+    ],
+    "anime_source": "Demon Slayer",
+    "role": "antagonist",
+    "power_tier": 5,
+    "abilities": [
+      "Flying Blood Sickles",
+      "Lethal poison generation",
+      "Core detachment (shared with Daki)"
+    ],
+    "arc_introduced": "Entertainment District Arc"
+  },
+  {
+    "id": "ds_enmu",
+    "name": "Enmu",
+    "guess_names": [
+      "Enmu lower 1",
+      "Enmuu"
+    ],
+    "anime_source": "Demon Slayer",
+    "role": "antagonist",
+    "power_tier": 4,
+    "abilities": [
+      "Sleep manipulation",
+      "Dream manipulation and core destruction",
+      "Flesh merging with objects"
+    ],
+    "arc_introduced": "Rehabilitation Training Arc"
+  },
+  {
+    "id": "ds_rui",
+    "name": "Rui",
+    "guess_names": [
+      "Rui spider demon",
+      "Ruii"
+    ],
+    "anime_source": "Demon Slayer",
+    "role": "antagonist",
+    "power_tier": 4,
+    "abilities": [
+      "Steel thread manipulation",
+      "Blood Demon Art (Cutting Thread Cage)",
+      "Demon family power distribution"
+    ],
+    "arc_introduced": "Mount Natagumo Arc"
+  },
+  {
+    "id": "ds_kyogai",
+    "name": "Kyogai",
+    "guess_names": [
+      "Kyogai drum demon",
+      "Kyogaii"
+    ],
+    "anime_source": "Demon Slayer",
+    "role": "antagonist",
+    "power_tier": 3,
+    "abilities": [
+      "Tsuzumi drumming",
+      "Spatial manipulation (rotating rooms)",
+      "Invisible slashing attacks"
+    ],
+    "arc_introduced": "Tsuzumi Mansion Arc"
+  },
+  {
+    "id": "ds_susamaru",
+    "name": "Susamaru",
+    "guess_names": [
+      "Susamaru temari",
+      "Susamarou"
+    ],
+    "anime_source": "Demon Slayer",
+    "role": "antagonist",
+    "power_tier": 2,
+    "abilities": [
+      "Temari (handball) manipulation",
+      "Multi-armed combat",
+      "Enhanced physical strength"
+    ],
+    "arc_introduced": "Asakusa Arc"
+  },
+  {
+    "id": "ds_yahaba",
+    "name": "Yahaba",
+    "guess_names": [
+      "Yahaba arrow demon",
+      "Yahabaa"
+    ],
+    "anime_source": "Demon Slayer",
+    "role": "antagonist",
+    "power_tier": 2,
+    "abilities": [
+      "Koketsu Arrow manipulation",
+      "Vector control",
+      "Enhanced tracking vision"
+    ],
+    "arc_introduced": "Asakusa Arc"
+  },
+  {
+    "id": "ds_nakime",
+    "name": "Nakime",
+    "guess_names": [
+      "Nakime biwa demon",
+      "Nakimee"
+    ],
+    "anime_source": "Demon Slayer",
+    "role": "antagonist",
+    "power_tier": 4,
+    "abilities": [
+      "Infinity Castle manipulation",
+      "Space manipulation via Biwa",
+      "Ocular detachment and spying"
+    ],
+    "arc_introduced": "Rehabilitation Training Arc"
+  },
+  {
+    "id": "ds_kaigaku",
+    "name": "Kaigaku",
+    "guess_names": [
+      "Kaigaku upper 6",
+      "Kaigakuu"
+    ],
+    "anime_source": "Demon Slayer",
+    "role": "antagonist",
+    "power_tier": 5,
+    "abilities": [
+      "Thunder Breathing techniques (corrupted)",
+      "Flesh manipulation",
+      "Electro-kinesis (black lightning)"
+    ],
+    "arc_introduced": "Infinity Castle Arc"
+  },
+  {
+    "id": "ds_urokodaki",
+    "name": "Sakonji Urokodaki",
+    "guess_names": [
+      "Urokodaki Sakonji",
+      "Urokodaki"
+    ],
+    "anime_source": "Demon Slayer",
+    "role": "supporting",
+    "power_tier": 4,
+    "abilities": [
+      "Water Breathing master",
+      "Trap making and survivalism",
+      "Enhanced smell"
+    ],
+    "arc_introduced": "Final Selection Arc"
+  },
+  {
+    "id": "ds_sabito",
+    "name": "Sabito",
+    "guess_names": [
+      "Sabito water",
+      "Sabitoo"
+    ],
+    "anime_source": "Demon Slayer",
+    "role": "supporting",
+    "power_tier": 3,
+    "abilities": [
+      "Water Breathing techniques",
+      "Swordsmanship prodigy",
+      "Spirit manifestation"
+    ],
+    "arc_introduced": "Final Selection Arc"
+  },
+  {
+    "id": "ds_makomo",
+    "name": "Makomo",
+    "guess_names": [
+      "Makomo spirit",
+      "Makomoo"
+    ],
+    "anime_source": "Demon Slayer",
+    "role": "supporting",
+    "power_tier": 2,
+    "abilities": [
+      "Water Breathing techniques",
+      "High agility",
+      "Spirit manifestation"
+    ],
+    "arc_introduced": "Final Selection Arc"
+  },
+  {
+    "id": "ds_haganezuka",
+    "name": "Hotaru Haganezuka",
+    "guess_names": [
+      "Haganezuka Hotaru",
+      "Haganezuka"
+    ],
+    "anime_source": "Demon Slayer",
+    "role": "supporting",
+    "power_tier": 1,
+    "abilities": [
+      "Master swordsmithing",
+      "Extreme dedication and focus",
+      "High physical durability"
+    ],
+    "arc_introduced": "Final Selection Arc"
+  },
+  {
+    "id": "ds_tamayo",
+    "name": "Tamayo",
+    "guess_names": [
+      "Tamayo doctor",
+      "Tamayoo"
+    ],
+    "anime_source": "Demon Slayer",
+    "role": "supporting",
+    "power_tier": 3,
+    "abilities": [
+      "Demon medicine expertise",
+      "Blood Demon Art (Bewitching Blood)",
+      "Muzan's curse removal"
+    ],
+    "arc_introduced": "Asakusa Arc"
+  },
+  {
+    "id": "ds_yushiro",
+    "name": "Yushiro",
+    "guess_names": [
+      "Yushiro demon",
+      "Yushirou"
+    ],
+    "anime_source": "Demon Slayer",
+    "role": "supporting",
+    "power_tier": 2,
+    "abilities": [
+      "Paper talisman manipulation",
+      "Invisibility and illusions",
+      "Mind reading and vision sharing"
+    ],
+    "arc_introduced": "Asakusa Arc"
+  },
+  {
+    "id": "ds_murata",
+    "name": "Murata",
+    "guess_names": [
+      "Murata demon slayer",
+      "Muratta"
+    ],
+    "anime_source": "Demon Slayer",
+    "role": "supporting",
+    "power_tier": 2,
+    "abilities": [
+      "Water Breathing (faint)",
+      "Survival skills",
+      "Standard demon-slaying combat"
+    ],
+    "arc_introduced": "Mount Natagumo Arc"
+  },
+  {
+    "id": "ds_kagaya",
+    "name": "Kagaya Ubuyashiki",
+    "guess_names": [
+      "Ubuyashiki Kagaya",
+      "Kagaya"
+    ],
+    "anime_source": "Demon Slayer",
+    "role": "supporting",
+    "power_tier": 1,
+    "abilities": [
+      "Soothing voice (charisma)",
+      "Master tactician",
+      "Foresight and intuition"
+    ],
+    "arc_introduced": "Rehabilitation Training Arc"
+  },
+  {
+    "id": "ds_aoi",
+    "name": "Aoi Kanzaki",
+    "guess_names": [
+      "Kanzaki Aoi",
+      "Aoi"
+    ],
+    "anime_source": "Demon Slayer",
+    "role": "supporting",
+    "power_tier": 2,
+    "abilities": [
+      "Medical expertise",
+      "Rehabilitation training",
+      "Basic Water Breathing (unused)"
+    ],
+    "arc_introduced": "Rehabilitation Training Arc"
+  },
+  {
+    "id": "ds_suma",
+    "name": "Suma",
+    "guess_names": [
+      "Suma kunoichi",
+      "Sumaa"
+    ],
+    "anime_source": "Demon Slayer",
+    "role": "supporting",
+    "power_tier": 2,
+    "abilities": [
+      "Kunoichi training",
+      "Kunai proficiency",
+      "High agility"
+    ],
+    "arc_introduced": "Entertainment District Arc"
+  },
+  {
+    "id": "ds_makio",
+    "name": "Makio",
+    "guess_names": [
+      "Makio kunoichi",
+      "Makioo"
+    ],
+    "anime_source": "Demon Slayer",
+    "role": "supporting",
+    "power_tier": 2,
+    "abilities": [
+      "Kunoichi training",
+      "Hand-to-hand combat",
+      "Espionage"
+    ],
+    "arc_introduced": "Entertainment District Arc"
+  },
+  {
+    "id": "ds_hinatsuru",
+    "name": "Hinatsuru",
+    "guess_names": [
+      "Hinatsuru kunoichi",
+      "Hinatsuruu"
+    ],
+    "anime_source": "Demon Slayer",
+    "role": "supporting",
+    "power_tier": 2,
+    "abilities": [
+      "Kunoichi training",
+      "Wisteria poison kunai",
+      "Strategic analysis"
+    ],
+    "arc_introduced": "Entertainment District Arc"
+  },
+  {
+    "id": "ds_kotetsu",
+    "name": "Kotetsu",
+    "guess_names": [
+      "Kotetsu doll maker",
+      "Kotetsuu"
+    ],
+    "anime_source": "Demon Slayer",
+    "role": "supporting",
+    "power_tier": 1,
+    "abilities": [
+      "Mechanical doll maintenance",
+      "Harsh training methods",
+      "Analytical combat skills"
+    ],
+    "arc_introduced": "Swordsmith Village Arc"
+  }
 ]
-
