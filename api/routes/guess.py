@@ -98,6 +98,11 @@ def submit_guess(payload: GuessRequest, request: Request) -> Dict[str, Any]:
         "guess_string": payload.guess_string,
         "distance": distance,
         "result": comparison,
+        "matched_character": {
+            "id": matched_char["id"],
+            "name": matched_char["name"],
+            "anime_source": matched_char.get("anime_source"),
+        },
         "guesses_used": guesses_used,
         "guesses_remaining": guesses_remaining,
         "won": won,

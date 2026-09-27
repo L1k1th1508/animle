@@ -25,11 +25,26 @@ def init_db(db_path: Optional[Path | str] = None) -> None:
     finally:
         conn.close()
 
+def ensure_db_ready(db_path: Optional[Path | str] = None) -> None:
+    """Safely ensure required tables exist before querying."""
+    conn = get_connection(db_path)
+    try:
+        cursor = conn.cursor()
+        cursor.execute("SELECT name FROM sqlite_master WHERE type='table' AND name='daily_target'")
+        if not cursor.fetchone():
+            with open(SCHEMA_PATH, "r", encoding="utf-8") as f:
+                schema_sql = f.read()
+            conn.executescript(schema_sql)
+            conn.commit()
+    finally:
+        conn.close()
+
 def get_recent_history(anime_id: str, window: Optional[int] = None, db_path: Optional[Path | str] = None) -> List[str]:
     """
     Get recent target character IDs for a given anime_id, ordered chronologically.
     If window is specified, returns at most `window` most recent.
     """
+    ensure_db_ready(db_path)
     conn = get_connection(db_path)
     try:
         cursor = conn.cursor()
@@ -69,6 +84,7 @@ def get_or_create_daily_target(
     if target_date is None:
         target_date = datetime.now(timezone.utc).strftime("%Y-%m-%d")
 
+    ensure_db_ready(db_path)
     conn = get_connection(db_path)
     try:
         cursor = conn.cursor()
@@ -107,6 +123,7 @@ def record_guess(
     db_path: Optional[Path | str] = None
 ) -> None:
     """Record a guess submission in guess_history."""
+    ensure_db_ready(db_path)
     conn = get_connection(db_path)
     try:
         cursor = conn.cursor()
@@ -129,6 +146,7 @@ def get_session_guesses(
     db_path: Optional[Path | str] = None
 ) -> List[str]:
     """Retrieve all character IDs guessed by this session for this anime and date."""
+    ensure_db_ready(db_path)
     conn = get_connection(db_path)
     try:
         cursor = conn.cursor()
