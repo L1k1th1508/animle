@@ -49,6 +49,34 @@
   const copyConfirmation = document.getElementById("copy-confirmation");
   const closeModalBtn = document.getElementById("close-modal-btn");
 
+  // Wheel Modal Elements
+  const openWheelBtn = document.getElementById("open-wheel-btn");
+  const wheelModalOverlay = document.getElementById("wheel-modal-overlay");
+  const closeWheelBtn = document.getElementById("close-wheel-btn");
+  const wheelCanvas = document.getElementById("wheel-canvas");
+  const spinWheelBtn = document.getElementById("spin-wheel-btn");
+  const wheelResultBanner = document.getElementById("wheel-result-banner");
+  const wheelResultAnime = document.getElementById("wheel-result-anime");
+  const playSelectedBtn = document.getElementById("play-selected-btn");
+
+  // Wheel State
+  let wheelCategories = [];
+  let currentWheelAngle = 0;
+  let isWheelSpinning = false;
+  let lastTickSlice = -1;
+
+  const ANIME_PALETTE = {
+    "One Piece": "#ea580c",
+    "Demon Slayer": "#9333ea",
+    "Blue Lock": "#0284c7",
+    "Black Clover": "#ca8a04",
+    "My Hero Academia": "#16a34a",
+    "Haikyuu": "#dc2626",
+    "Death Note": "#475569"
+  };
+
+  const FALLBACK_COLORS = ["#8b5cf6", "#ec4899", "#06b6d4", "#f97316", "#10b981", "#6366f1"];
+
   // Initialize
   async function init() {
     setupEventListeners();
@@ -69,6 +97,8 @@
         opt.textContent = `${p.anime} (${p.character_count} chars)${p.beta ? " [Beta]" : ""}`;
         animeSelect.appendChild(opt);
       });
+
+      initWheel(puzzles);
 
       // Default to One Piece or first option
       const savedAnime = localStorage.getItem("animle_selected_anime");
@@ -378,6 +408,164 @@
               .replace(/'/g, "&#039;");
   }
 
+  // --- Picker Wheel Logic ---
+  function playTickSound() {
+    try {
+      const AudioCtx = window.AudioContext || window.webkitAudioContext;
+      if (!AudioCtx) return;
+      const ctx = new AudioCtx();
+      const osc = ctx.createOscillator();
+      const gain = ctx.createGain();
+      osc.type = "triangle";
+      osc.frequency.setValueAtTime(650, ctx.currentTime);
+      gain.gain.setValueAtTime(0.06, ctx.currentTime);
+      gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.035);
+      osc.connect(gain);
+      gain.connect(ctx.destination);
+      osc.start();
+      osc.stop(ctx.currentTime + 0.035);
+    } catch (e) {
+      // Audio playback might be restricted before user gesture
+    }
+  }
+
+  function initWheel(puzzles) {
+    wheelCategories = puzzles.map(p => p.anime);
+    drawWheel();
+  }
+
+  function drawWheel() {
+    if (!wheelCanvas) return;
+    const ctx = wheelCanvas.getContext("2d");
+    const numSlices = wheelCategories.length || 7;
+    const sliceAngle = (2 * Math.PI) / numSlices;
+    const centerX = wheelCanvas.width / 2;
+    const centerY = wheelCanvas.height / 2;
+    const radius = centerX - 12;
+
+    ctx.clearRect(0, 0, wheelCanvas.width, wheelCanvas.height);
+
+    // Draw slices
+    for (let i = 0; i < numSlices; i++) {
+      const angle = currentWheelAngle + i * sliceAngle;
+      const anime = wheelCategories[i] || `Anime ${i + 1}`;
+      const color = ANIME_PALETTE[anime] || FALLBACK_COLORS[i % FALLBACK_COLORS.length];
+
+      // Slice sector
+      ctx.beginPath();
+      ctx.moveTo(centerX, centerY);
+      ctx.arc(centerX, centerY, radius, angle, angle + sliceAngle);
+      ctx.closePath();
+      ctx.fillStyle = color;
+      ctx.fill();
+
+      // Border between slices
+      ctx.strokeStyle = "#0f172a";
+      ctx.lineWidth = 2.5;
+      ctx.stroke();
+
+      // Text label
+      ctx.save();
+      ctx.translate(centerX, centerY);
+      ctx.rotate(angle + sliceAngle / 2);
+      ctx.textAlign = "right";
+      ctx.fillStyle = "#ffffff";
+      ctx.font = "bold 13px 'Plus Jakarta Sans', sans-serif";
+      ctx.shadowColor = "rgba(0, 0, 0, 0.75)";
+      ctx.shadowBlur = 4;
+      ctx.shadowOffsetX = 1;
+      ctx.shadowOffsetY = 1;
+
+      // Fit or abbreviate labels cleanly
+      let label = anime;
+      if (label === "My Hero Academia") label = "My Hero";
+      ctx.fillText(label, radius - 20, 5);
+      ctx.restore();
+    }
+
+    // Outer rim border
+    ctx.beginPath();
+    ctx.arc(centerX, centerY, radius, 0, 2 * Math.PI);
+    ctx.strokeStyle = "#38bdf8";
+    ctx.lineWidth = 4;
+    ctx.stroke();
+
+    // Pegs on outer rim
+    for (let i = 0; i < numSlices * 2; i++) {
+      const pegAngle = currentWheelAngle + (i * Math.PI / numSlices);
+      const pegX = centerX + Math.cos(pegAngle) * (radius - 2);
+      const pegY = centerY + Math.sin(pegAngle) * (radius - 2);
+
+      ctx.beginPath();
+      ctx.arc(pegX, pegY, 3.5, 0, 2 * Math.PI);
+      ctx.fillStyle = "#fef08a";
+      ctx.shadowColor = "#f59e0b";
+      ctx.shadowBlur = 5;
+      ctx.fill();
+    }
+  }
+
+  function spinWheel() {
+    if (isWheelSpinning || wheelCategories.length === 0) return;
+    isWheelSpinning = true;
+    spinWheelBtn.disabled = true;
+    wheelResultBanner.style.display = "none";
+
+    const numSlices = wheelCategories.length;
+    const sliceAngle = (2 * Math.PI) / numSlices;
+    const startAngle = currentWheelAngle;
+    
+    // 5 to 8 full rotations + random destination angle
+    const extraRounds = (5 + Math.random() * 3) * (2 * Math.PI);
+    const randomOffset = Math.random() * (2 * Math.PI);
+    const targetAngle = startAngle + extraRounds + randomOffset;
+    const totalDelta = targetAngle - startAngle;
+
+    const duration = 4200; // 4.2 seconds
+    const startTime = performance.now();
+
+    function animate(now) {
+      const elapsed = now - startTime;
+      const progress = Math.min(elapsed / duration, 1);
+      // Smooth quartic ease-out
+      const ease = 1 - Math.pow(1 - progress, 4);
+
+      currentWheelAngle = startAngle + totalDelta * ease;
+
+      // Pointer is fixed at top center (angle: 3*PI/2)
+      const topPointerAngle = (3 * Math.PI / 2 - (currentWheelAngle % (2 * Math.PI)) + 2 * Math.PI) % (2 * Math.PI);
+      const currentSlice = Math.floor(topPointerAngle / sliceAngle) % numSlices;
+      if (currentSlice !== lastTickSlice) {
+        lastTickSlice = currentSlice;
+        playTickSound();
+      }
+
+      drawWheel();
+
+      if (progress < 1) {
+        requestAnimationFrame(animate);
+      } else {
+        // Spin finished
+        isWheelSpinning = false;
+        spinWheelBtn.disabled = false;
+
+        const winningSlice = currentSlice;
+        const winnerAnime = wheelCategories[winningSlice];
+
+        wheelResultAnime.textContent = winnerAnime;
+        wheelResultBanner.style.display = "flex";
+
+        playSelectedBtn.onclick = () => {
+          animeSelect.value = winnerAnime;
+          selectAnime(winnerAnime);
+          wheelModalOverlay.style.display = "none";
+        };
+      }
+    }
+
+    requestAnimationFrame(animate);
+  }
+
   // Event Listeners
   function setupEventListeners() {
     animeSelect.addEventListener("change", (e) => {
@@ -428,6 +616,33 @@
     closeModalBtn.addEventListener("click", () => {
       modalOverlay.style.display = "none";
     });
+
+    // Wheel Modal Listeners
+    if (openWheelBtn) {
+      openWheelBtn.addEventListener("click", () => {
+        wheelModalOverlay.style.display = "flex";
+        wheelResultBanner.style.display = "none";
+        drawWheel();
+      });
+    }
+
+    if (closeWheelBtn) {
+      closeWheelBtn.addEventListener("click", () => {
+        if (!isWheelSpinning) wheelModalOverlay.style.display = "none";
+      });
+    }
+
+    if (wheelModalOverlay) {
+      wheelModalOverlay.addEventListener("click", (e) => {
+        if (e.target === wheelModalOverlay && !isWheelSpinning) {
+          wheelModalOverlay.style.display = "none";
+        }
+      });
+    }
+
+    if (spinWheelBtn) {
+      spinWheelBtn.addEventListener("click", spinWheel);
+    }
   }
 
   // Run on DOM load
