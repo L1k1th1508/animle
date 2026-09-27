@@ -74,12 +74,42 @@ animle/
 ### 1. Prerequisites
 - Python 3.9+ installed.
 
-### 2. Install Dependencies
+### 2. Set Up a Virtual Environment (Recommended)
+
+Creating an isolated virtual environment prevents dependency conflicts:
+
+**On Windows (PowerShell):**
+```powershell
+# Create virtual environment
+python -m venv .venv
+
+# Activate virtual environment
+.\.venv\Scripts\Activate.ps1
+
+# If PowerShell script execution policy blocks activation, run once:
+# Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+```
+
+**On Windows (Command Prompt):**
+```cmd
+python -m venv .venv
+.\.venv\Scripts\activate.bat
+```
+
+**On macOS / Linux:**
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+```
+
+When activated, your terminal prompt will display `(.venv)`. To exit the virtual environment later, simply run `deactivate`.
+
+### 3. Install Dependencies
 ```bash
 pip install -r requirements.txt
 ```
 
-### 3. Run the Server
+### 4. Run the Server
 ```bash
 python -m uvicorn api.main:app --reload --host 127.0.0.1 --port 8000
 ```
