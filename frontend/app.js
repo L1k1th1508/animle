@@ -17,7 +17,7 @@
   let isGameOver = false;
 
   // DOM Elements
-  const animeSelect = document.getElementById("anime-select");
+  const headerAnimeBadge = document.getElementById("header-anime-badge");
   const currentAnimeName = document.getElementById("current-anime-name");
   const guessCounter = document.getElementById("guess-counter");
   const rosterSize = document.getElementById("roster-size");
@@ -59,7 +59,8 @@
   const wheelResultAnime = document.getElementById("wheel-result-anime");
   const playSelectedBtn = document.getElementById("play-selected-btn");
 
-  // Wheel State
+  // Wheel State & 20-minute Spin Cooldown
+  const SPIN_COOLDOWN_MS = 20 * 60 * 1000; // 20 minutes
   let wheelCategories = [];
   let currentWheelAngle = 0;
   let isWheelSpinning = false;
@@ -77,10 +78,63 @@
 
   const FALLBACK_COLORS = ["#8b5cf6", "#ec4899", "#06b6d4", "#f97316", "#10b981", "#6366f1"];
 
+  // Cooldown Helpers
+  function getCooldownRemaining() {
+    const nextSpinTime = parseInt(localStorage.getItem("animle_next_spin_time") || "0", 10);
+    return Math.max(0, nextSpinTime - Date.now());
+  }
+
+  function setSpinCooldown() {
+    localStorage.setItem("animle_next_spin_time", (Date.now() + SPIN_COOLDOWN_MS).toString());
+  }
+
+  function formatTime(ms) {
+    const totalSecs = Math.ceil(ms / 1000);
+    const mins = Math.floor(totalSecs / 60);
+    const secs = totalSecs % 60;
+    return `${mins}m ${secs < 10 ? '0' : ''}${secs}s`;
+  }
+
+  function updateCooldownUI() {
+    const remaining = getCooldownRemaining();
+    const wheelSubtitle = document.querySelector(".wheel-subtitle");
+
+    if (remaining > 0) {
+      if (openWheelBtn) {
+        openWheelBtn.innerHTML = `⏳ Next Spin: ${formatTime(remaining)}`;
+        openWheelBtn.style.opacity = "0.85";
+      }
+      if (spinWheelBtn && !isWheelSpinning) {
+        spinWheelBtn.disabled = true;
+        spinWheelBtn.style.fontSize = "0.75rem";
+        spinWheelBtn.style.lineHeight = "1.2";
+        spinWheelBtn.innerHTML = `WAIT<br>${formatTime(remaining)}`;
+      }
+      if (wheelSubtitle) {
+        wheelSubtitle.innerHTML = `You get 1 spin! Next spin resumes in: <strong style="color: #f59e0b;">${formatTime(remaining)}</strong>`;
+      }
+    } else {
+      if (openWheelBtn) {
+        openWheelBtn.innerHTML = "🎡 Spin Wheel (1 Ready)";
+        openWheelBtn.style.opacity = "1";
+      }
+      if (spinWheelBtn && !isWheelSpinning) {
+        spinWheelBtn.disabled = false;
+        spinWheelBtn.style.fontSize = "0.95rem";
+        spinWheelBtn.innerHTML = "SPIN";
+      }
+      if (wheelSubtitle) {
+        wheelSubtitle.innerHTML = "You have <strong>1 spin</strong>! Spin to decide which anime character you must guess.";
+      }
+    }
+  }
+
   // Initialize
   async function init() {
     setupEventListeners();
     await loadCategories();
+    updateCooldownUI();
+    setInterval(updateCooldownUI, 1000);
   }
 
   // Load all available anime categories
@@ -90,23 +144,14 @@
       if (!res.ok) throw new Error("Failed to fetch puzzles");
       const puzzles = await res.json();
 
-      animeSelect.innerHTML = "";
-      puzzles.forEach((p, idx) => {
-        const opt = document.createElement("option");
-        opt.value = p.anime;
-        opt.textContent = `${p.anime} (${p.character_count} chars)${p.beta ? " [Beta]" : ""}`;
-        animeSelect.appendChild(opt);
-      });
-
       initWheel(puzzles);
 
-      // Default to One Piece or first option
+      // Default to One Piece or saved anime
       const savedAnime = localStorage.getItem("animle_selected_anime");
       const defaultAnime = (savedAnime && puzzles.some(p => p.anime === savedAnime))
         ? savedAnime
         : (puzzles.find(p => p.anime === "One Piece")?.anime || puzzles[0].anime);
 
-      animeSelect.value = defaultAnime;
       await selectAnime(defaultAnime);
     } catch (err) {
       console.error(err);
@@ -118,6 +163,8 @@
   async function selectAnime(anime) {
     currentAnime = anime;
     localStorage.setItem("animle_selected_anime", anime);
+    if (headerAnimeBadge) headerAnimeBadge.textContent = anime;
+
     guessesHistory = [];
     isGameOver = false;
     resultsBody.innerHTML = "";
@@ -506,7 +553,7 @@
   }
 
   function spinWheel() {
-    if (isWheelSpinning || wheelCategories.length === 0) return;
+    if (isWheelSpinning || getCooldownRemaining() > 0 || wheelCategories.length === 0) return;
     isWheelSpinning = true;
     spinWheelBtn.disabled = true;
     wheelResultBanner.style.display = "none";
@@ -545,9 +592,10 @@
       if (progress < 1) {
         requestAnimationFrame(animate);
       } else {
-        // Spin finished
+        // Spin finished: lock spin for 20 minutes
         isWheelSpinning = false;
-        spinWheelBtn.disabled = false;
+        setSpinCooldown();
+        updateCooldownUI();
 
         const winningSlice = currentSlice;
         const winnerAnime = wheelCategories[winningSlice];
@@ -555,11 +603,19 @@
         wheelResultAnime.textContent = winnerAnime;
         wheelResultBanner.style.display = "flex";
 
-        playSelectedBtn.onclick = () => {
-          animeSelect.value = winnerAnime;
+        const applySelection = () => {
           selectAnime(winnerAnime);
           wheelModalOverlay.style.display = "none";
         };
+
+        playSelectedBtn.onclick = applySelection;
+
+        // Auto close and start game after 2.5 seconds
+        setTimeout(() => {
+          if (wheelModalOverlay.style.display !== "none") {
+            applySelection();
+          }
+        }, 2500);
       }
     }
 
@@ -568,10 +624,6 @@
 
   // Event Listeners
   function setupEventListeners() {
-    animeSelect.addEventListener("change", (e) => {
-      selectAnime(e.target.value);
-    });
-
     guessInput.addEventListener("input", handleAutocomplete);
 
     guessInput.addEventListener("keydown", (e) => {

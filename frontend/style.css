@@ -92,34 +92,24 @@ body {
 .picker-container {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 16px;
   background: var(--bg-card);
-  padding: 8px 16px;
+  padding: 10px 20px;
   border-radius: var(--radius-md);
   border: 1px solid var(--border-color);
   box-shadow: var(--shadow-sm);
 }
 
-.picker-label {
-  font-weight: 600;
-  font-size: 0.9rem;
+.category-indicator {
+  font-size: 0.95rem;
   color: var(--text-muted);
 }
 
-.anime-select {
-  background: transparent;
-  color: var(--text-main);
-  font-size: 0.95rem;
-  font-weight: 600;
-  border: none;
-  outline: none;
-  cursor: pointer;
-  padding: 4px 8px;
-}
-
-.anime-select option {
-  background: var(--bg-card);
-  color: var(--text-main);
+.header-anime-badge {
+  color: #38bdf8;
+  font-size: 1.05rem;
+  font-weight: 800;
+  margin-left: 4px;
 }
 
 .wheel-open-btn {
