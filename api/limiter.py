@@ -2,8 +2,8 @@ import time
 from collections import defaultdict
 from fastapi import HTTPException, Request
 
-# Max 20 requests per 10-second rolling window per session/IP
-RATE_LIMIT_WINDOW_SECONDS = 10.0
+# Max 1 requests per 1-second rolling window per session/IP
+RATE_LIMIT_WINDOW_SECONDS = 10
 RATE_LIMIT_MAX_REQUESTS = 20
 
 _requests = defaultdict(list)

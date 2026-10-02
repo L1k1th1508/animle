@@ -60,7 +60,7 @@
   const playSelectedBtn = document.getElementById("play-selected-btn");
 
   // Wheel State & 20-minute Spin Cooldown
-  const SPIN_COOLDOWN_MS = 20 * 60 * 1000; // 20 minutes
+  const SPIN_COOLDOWN_MS = 1 * 60 * 1000; // 1 minute
   let wheelCategories = [];
   let currentWheelAngle = 0;
   let isWheelSpinning = false;
