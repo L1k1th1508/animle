@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Daily mystery · Animle</title><link rel="stylesheet" href="home.css">
+  <script src="daily.js" defer></script>
+</head><body>
+  <header><strong>Animle</strong><a href="./">Recommendations</a></header>
+  <main>
+    <p id="date"></p><h1>Who am I?</h1>
+    <p>Everyone gets the same mystery each day. Guess from the story clues, or uncover the next one. A wrong guess reveals another clue.</p>
+    <ol id="clues"></ol>
+    <form id="round">
+      <label for="answer">Character name</label>
+      <input id="answer" required maxlength="80" autocomplete="off">
+      <div><button>Guess</button> <button id="next" type="button">Next clue</button></div>
+    </form>
+    <section aria-live="polite"><p id="message"></p><div id="ending" hidden>
+      <p id="score"></p><button id="share">Copy result</button>
+      <p><a id="discover"></a></p>
+    </div></section>
+    <p><a href="puzzle.html">Play the classic character game</a></p>
+  </main>
+</body></html>

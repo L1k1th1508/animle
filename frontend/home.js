@@ -35,6 +35,10 @@ try {
     if (Array.isArray(saved?.[title])) history[title] = saved[title];
   }
 } catch { /* Storage can be unavailable. */ }
+const puzzleTheme = new URLSearchParams(location.search).get("theme");
+if (reactions.some(([tag]) => tag === puzzleTheme)) {
+  showRecommendations(new Set([puzzleTheme]));
+}
 document.querySelector("form").addEventListener("submit", event => {
   event.preventDefault();
   const tags = new Set(Array.from(document.querySelectorAll(":checked"), box => box.value));
@@ -49,7 +53,11 @@ document.querySelector("form").addEventListener("submit", event => {
   }
   history[show.value] = [...tags];
   try { localStorage.setItem("animle.reactions", JSON.stringify(history)); } catch { /* Session only. */ }
-  const previous = Object.values(history).flat();
+  showRecommendations(tags);
+});
+function showRecommendations(tags) {
+  results.replaceChildren();
+  const previous = [...Object.values(history).flat(), ...tags];
   const ranked = catalog.filter(([title]) => !(title in history)).map(([title, traits]) => {
     const matches = traits.filter(tag => previous.includes(tag));
     const score = matches.reduce((sum, tag) => sum + previous.filter(t => t === tag).length + (tags.has(tag) ? previous.length : 0), 0);
@@ -67,4 +75,4 @@ document.querySelector("form").addEventListener("submit", event => {
     entry.append(name, reason);
     results.append(entry);
   }
-});
+}

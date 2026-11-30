@@ -17,3 +17,6 @@ textarea { min-height:5.5rem; resize:vertical }
 button { background:#444082; color:white; justify-self:start; cursor:pointer }
 article { border-top:1px solid #a4a1be; padding:.5rem 0 }
 :focus-visible { outline:3px solid #805900; outline-offset:3px }
+[hidden] { display:none }
+#answer { padding:.8rem; font:inherit; border:1px solid #777695; border-radius:.5rem }
+#clues li { padding:.65rem .4rem; line-height:1.5 }
