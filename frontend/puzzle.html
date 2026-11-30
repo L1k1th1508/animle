@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Animle — Daily Anime Guessing Game</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="app-container">
+    <header class="header">
+      <div class="logo-area">
+        <a href="./" style="color:inherit">Back to recommendations</a>
+        <h1 class="logo">ANIMLE <span class="logo-badge">DAILY</span></h1>
+        <p class="tagline">Guess the daily anime character • New puzzle every UTC day</p>
+      </div>
+
+      <div class="picker-container">
+        <span class="category-indicator">Category: <strong id="header-anime-badge" class="header-anime-badge">Loading...</strong></span>
+        <button id="open-wheel-btn" class="wheel-open-btn" title="Spin the picker wheel">🎡 Spin Wheel to Change</button>
+      </div>
+    </header>
+
+    <!-- Picker Wheel Modal -->
+    <div id="wheel-modal-overlay" class="modal-overlay" style="display: none;">
+      <div class="wheel-modal-card">
+        <div class="wheel-modal-header">
+          <h2 class="wheel-title">🎡 Anime Picker Wheel</h2>
+          <button id="close-wheel-btn" class="close-icon-btn" aria-label="Close">&times;</button>
+        </div>
+        <p class="wheel-subtitle">Spin to let fate decide which anime character you guess today!</p>
+
+        <div class="wheel-wrapper">
+          <div class="wheel-pointer">▼</div>
+          <canvas id="wheel-canvas" width="360" height="360"></canvas>
+          <button id="spin-wheel-btn" class="spin-center-btn">SPIN</button>
+        </div>
+
+        <div id="wheel-result-banner" class="wheel-result-banner" style="display: none;">
+          <span class="wheel-result-label">Landed on:</span>
+          <span id="wheel-result-anime" class="wheel-result-anime">One Piece</span>
+          <button id="play-selected-btn" class="play-selected-btn">Play This Anime ➔</button>
+        </div>
+      </div>
+    </div>
+
+    <main class="main-content">
+      <!-- Game Info Bar -->
+      <section class="game-bar" id="game-bar">
+        <div class="info-pill" id="anime-title-pill">
+          <span class="label">Anime:</span>
+          <span class="value" id="current-anime-name">Loading...</span>
+        </div>
+        <div class="info-pill" id="counter-pill">
+          <span class="label">Guesses:</span>
+          <span class="value" id="guess-counter">0 / 6</span>
+        </div>
+        <div class="info-pill" id="roster-pill">
+          <span class="label">Roster:</span>
+          <span class="value" id="roster-size">-- chars</span>
+        </div>
+        <div class="beta-notice" id="beta-notice" style="display: none;">
+          ⚡ Beta: Smaller roster pool (&lt;10 characters)
+        </div>
+      </section>
+
+      <!-- Hint Section -->
+      <section class="hint-section" id="hint-section">
+        <div class="hint-card">
+          <div class="hint-header">
+            <span class="hint-icon">💡</span>
+            <span class="hint-title">Relationship Graph Hint</span>
+          </div>
+          <div class="hint-body" id="hint-body">
+            <p id="hint-status-text">Unlocks after 3 wrong guesses.</p>
+            <button id="unlock-hint-btn" class="hint-btn" disabled>Reveal Hint</button>
+          </div>
+          <div id="revealed-hint" class="revealed-hint" style="display: none;"></div>
+        </div>
+      </section>
+
+      <!-- Guess Input Box & Autocomplete -->
+      <section class="guess-section" id="guess-section">
+        <form id="guess-form" class="guess-form" autocomplete="off">
+          <div class="input-wrapper">
+            <input
+              type="text"
+              id="guess-input"
+              class="guess-input"
+              placeholder="Type character name (e.g. Luffy, Zoro, Tanjiro)..."
+              required
+            />
+            <div id="autocomplete-list" class="autocomplete-items"></div>
+          </div>
+          <button type="submit" id="submit-guess-btn" class="submit-btn">Guess</button>
+        </form>
+        <div id="feedback-msg" class="feedback-msg"></div>
+      </section>
+
+      <!-- Results Grid Table -->
+      <section class="results-section">
+        <div class="table-container">
+          <table class="results-table">
+            <thead>
+              <tr>
+                <th>Character</th>
+                <th>Anime</th>
+                <th>Role</th>
+                <th>Power Tier</th>
+                <th>Abilities</th>
+              </tr>
+            </thead>
+            <tbody id="results-body">
+              <!-- Result rows inserted here dynamically -->
+            </tbody>
+          </table>
+          <div id="empty-state" class="empty-state">
+            Start typing a character name above to make your first guess!
+          </div>
+        </div>
+      </section>
+
+      <!-- Game Over Modal / Card -->
+      <div id="game-over-overlay" class="modal-overlay" style="display: none;">
+        <div class="modal-card">
+          <div id="modal-status-icon" class="modal-icon">🏆</div>
+          <h2 id="modal-title" class="modal-title">You Won!</h2>
+          <p id="modal-desc" class="modal-desc">You guessed the character in 3/6 attempts.</p>
+
+          <div class="target-reveal-box" id="target-reveal-box">
+            <div class="target-label">Today's Target:</div>
+            <div class="target-name" id="target-name">Monkey D. Luffy</div>
+            <div class="target-details" id="target-details">Protagonist • Tier 5 • One Piece</div>
+          </div>
+
+          <div class="share-box">
+            <div class="share-preview" id="share-preview"></div>
+            <button id="share-btn" class="share-btn">📋 Copy Share Score</button>
+            <span id="copy-confirmation" class="copy-confirmation">Copied to clipboard!</span>
+          </div>
+
+          <div class="modal-actions">
+            <button id="close-modal-btn" class="close-btn">Close & View Board</button>
+          </div>
+        </div>
+      </div>
+
+    </main>
+
+    <footer class="footer">
+      <p>Animle • Inspired by Wordle and Loldle • Resets every midnight UTC</p>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
