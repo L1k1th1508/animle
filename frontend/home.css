@@ -1,0 +1,22 @@
+:root { color-scheme:light; font-family:"Plus Jakarta Sans",system-ui,sans-serif; color:#212342; background:#f0effa }
+* { box-sizing:border-box }
+body { margin:0 }
+header,main { max-width:760px; margin:auto; padding:1.3rem clamp(1rem,5vw,3rem) }
+header { display:flex; justify-content:space-between; align-items:center; border-bottom:2px solid #37365f }
+header strong { font-size:1.6rem; letter-spacing:-.08em }
+a { color:#46408c }
+h1 { font-size:clamp(2.8rem,8vw,5rem); letter-spacing:-.07em; line-height:1; margin:1.5rem 0 1rem }
+p { line-height:1.6 }
+form { display:grid; gap:.65rem; margin:2rem 0 }
+fieldset { margin:.8rem 0; padding:0; border:0 }
+legend,label { font-weight:650 }
+#chips { display:flex; flex-wrap:wrap; gap:.5rem; margin-top:.65rem }
+#chips label { background:white; border-radius:2rem; padding:.5rem .8rem; font-weight:500; cursor:pointer }
+select,textarea,button { font:inherit; padding:.8rem; border-radius:.5rem; border:1px solid #777695 }
+textarea { min-height:5.5rem; resize:vertical }
+button { background:#444082; color:white; justify-self:start; cursor:pointer }
+article { border-top:1px solid #a4a1be; padding:.5rem 0 }
+:focus-visible { outline:3px solid #805900; outline-offset:3px }
+[hidden] { display:none }
+#answer { padding:.8rem; font:inherit; border:1px solid #777695; border-radius:.5rem }
+#clues li { padding:.65rem .4rem; line-height:1.5 }
